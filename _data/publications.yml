@@ -13,16 +13,54 @@
   - Seid Muhie Yimam
   - Anshuman Chhabra
   year: 2026
-  venue: arXiv (Cornell University)
-  type: preprint
-  doi: 10.48550/arxiv.2604.20996
+  venue: 'Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)'
+  type: conference
+  doi: 10.18653/2026.findings-emnlp.546
   url: https://openalex.org/W7155525670
-  pdf: https://arxiv.org/pdf/2604.20996
+  pdf: https://aclanthology.org/2026.findings-emnlp.546.pdf
   sources:
   - openalex
   - semanticscholar
   arxiv: '2604.20996'
-  doi_url: https://doi.org/10.48550/arxiv.2604.20996
+  doi_url: https://doi.org/10.18653/2026.findings-emnlp.546
+- title: 'AfriNORM: An Evaluation Benchmark for Normative Reasoning of LLMs Across African Cultures'
+  authors:
+  - Ahmad Samuel Gali
+  - Tadesse Destaw Belay
+  - Idris Abdulmumin
+  - Seid Muhie Yimam
+  - Shamsuddeen Hassan Muhammad
+  year: 2026
+  venue: arXiv
+  type: preprint
+  doi: 10.48550/arxiv.2611.22580
+  url: https://openalex.org/W7235898054
+  pdf: https://arxiv.org/pdf/2611.22580
+  sources:
+  - openalex
+  - semanticscholar
+  arxiv: '2611.22580'
+  doi_url: https://doi.org/10.48550/arxiv.2611.22580
+- title: 'Aligning Large Language Models for Safety in African Languages: A Case Study of Hausa'
+  authors:
+  - Valdini Douglace Lemofouet
+  - Blessing Ngozi Uzor
+  - Paula Chikaodinaka Anyanwu
+  - Danielle Blanche Kapsa
+  - Saminu Mohammad Aliyu
+  - Seid Muhie Yimam
+  - Shamsuddeen Hassan Muhammad
+  year: 2026
+  venue: arXiv
+  type: preprint
+  doi: 10.48550/arxiv.2610.37245
+  url: https://openalex.org/W7224097909
+  pdf: https://arxiv.org/pdf/2610.37245
+  sources:
+  - openalex
+  - semanticscholar
+  arxiv: '2610.37245'
+  doi_url: https://doi.org/10.48550/arxiv.2610.37245
 - title: 'AmharicStoryQA: A Multicultural Story Question Answering Benchmark in Amharic'
   authors:
   - Israel Abebe Azime
@@ -33,39 +71,38 @@
   - Seid Muhie Yimam
   - Dietrich Klakow
   year: 2026
-  venue: arXiv (Cornell University)
-  type: preprint
-  doi: 10.48550/arxiv.2602.02774
+  venue: Widening NLP Workshop (WiNLP)
+  type: workshop
+  doi: 10.18653/2026.winlp-main.3
   url: https://openalex.org/W7127594048
-  pdf: https://arxiv.org/pdf/2602.02774
+  pdf: https://aclanthology.org/2026.winlp-main.3.pdf
   sources:
   - openalex
   - semanticscholar
   arxiv: '2602.02774'
-  doi_url: https://doi.org/10.48550/arxiv.2602.02774
+  doi_url: https://doi.org/10.18653/2026.winlp-main.3
 - title: 'Beyond Majority Voting: Agreement-Based Clustering to Model Annotator Perspectives in Subjective
     NLP Tasks'
   authors:
   - Tadesse Destaw Belay
   - Ibrahim Said Ahmad
   - Idris Abdulmumin
-  - Abinew Ali Ayele
-  - Alexander F. Gelbukh
-  - Eusebio Ricárdez-Vázquez
-  - Olga Kolesnikova
+  - A. Ayele
+  - A. Gelbukh
+  - Eusebio Ric'ardez-V'azquez
+  - O. Kolesnikova
   - Shamsuddeen Hassan Muhammad
-  - Seid Muhie Yimam
+  - S. Yimam
   year: 2026
   venue: Transactions of the Association for Computational Linguistics
   type: journal
-  doi: 10.48550/arxiv.2605.09955
-  url: https://openalex.org/W7160932991
-  pdf: https://arxiv.org/pdf/2605.09955
-  sources:
-  - openalex
-  - semanticscholar
+  doi: 10.1162/tacl.a.731
+  url: https://www.semanticscholar.org/paper/6ba57d2ac9380e83892612931e59038248c02e31
+  pdf: https://doi.org/10.1162/tacl.a.731
   arxiv: '2605.09955'
-  doi_url: https://doi.org/10.48550/arxiv.2605.09955
+  sources:
+  - semanticscholar
+  doi_url: https://doi.org/10.1162/tacl.a.731
 - title: Can I Read My X-Ray Report? Towards Accessible Radiology Report in Low-Resource African Context
   authors:
   - Aziza Umer Yibrie
@@ -78,116 +115,88 @@
   url: https://www.semanticscholar.org/paper/073af61b7730a6580abf67779b1f2078d1c5e053
   sources:
   - semanticscholar
-- title: 'CommonLID: Re-evaluating State-of-the-Art Language Identification Performance on Web Data'
+- title: 'CommonLID: Re-evaluating State-of-the-Art Language Identification Performance on Web Dana'
   authors:
-  - Pedro Ortiz Suarez
-  - Laurie Burchell
-  - Catherine Arnett
-  - Rafael Mosquera
-  - Sara Hincapié Monsalve
-  - Thom Vaughan
-  - D. Stewart
-  - Malte Ostendorff
+  - Association for Computational Linguistics 2026
   - Idris Abdulmumin
-  - V. Marivate
-  - Shamsuddeen Hassan Muhammad
-  - A. Tonja
-  - Hend Al-Khalifa
-  - Nadia Ghezaiel Hammouda
-  - V. Otiende
-  - Tack Hwa Wong
-  - Jakhongir Saydaliev
-  - Melika Nobakhtian
-  - Muhammad Ravi Shulthan Habibi
-  - Kranti Chalamalasetti
-  - Carol Muchemi
-  - Khang Nguyen
-  - F. Adam
-  - Luis Frentzen Salim
-  - Reem Alqifari
-  - C. Amol
-  - Joseph Marvin Imperial
-  - Ilker Kesen
-  - Ahmad Mustafid
-  - Pavel Stepachev
-  - Leshem Choshen
-  - David Anugraha
-  - Hamada Nayel
-  - S. Yimam
-  - Vallerie Alexandra Putra
-  - My Chiffon Nguyen
-  - Azmine Toushik Wasi
-  - Gouthami Vadithya
-  - Rob van der Goot
-  - Lanwenn ar C'horr
-  - Karan Dua
-  - Andrew Yates
-  - Mithil Bangera
-  - Yeshil Bangera
-  - Hitesh Laxmichand Patel
-  - Shu Okabe
-  - Fenal Ashokbhai Ilasariya
-  - Dmitry Gaynullin
-  - Genta Indra Winata
-  - Yiyuan Li
-  - Juan Mart'inez
-  - Amit Agarwal
-  - Ikhlasul Akmal Hanif
   - Raia Abu Ahmad
   - Esther Adenuga
-  - Filbert Aurelian Tjiaranata
-  - Weerayut Buaphet
-  - M. Anugraha
-  - Sowmya Vajjala
-  - Benjamin Rice
-  - A. Amirudin
-  - Jesujoba Oluwadara Alabi
-  - Srikant Panda
-  - Yassine Toughrai
-  - Bruhan Kyomuhendo
-  - Daniel Ruffinelli
-  - A. Akshata
-  - Manuel Goulão
-  - Ej Zhou
-  - I. Ramirez
+  - Amit Agarwal
+  - Amit Agarwal
   - Cristina Aggazzotti
-  - Konstantin Dobler
-  - J. Kevin
-  - Quentin Pages
+  - Jesujoba Oluwadara Alabi
+  - Hend Suliman Al-Khalifa
+  - Reem Fahad Alqifari
   - Nicholas Andrews
-  - Nuhu Ibrahim
-  - Mattes Ruckdeschel
-  - Amr Keleg
-  - Mike Zhang
-  - Casper Muziri
-  - Saron Samuel
-  - Sotaro Takeshita
-  - Kun Kerdthaisong
-  - Luca Foppiano
-  - Rasul Dent
-  - Tommaso Green
-  - Ahmad Mustapha Wali
-  - Kamohelo Makaaka
-  - Vicky Feliren
-  - Inshirah Idris
-  - Hande Çelikkanat
-  - Abdulhamid Abubakar
-  - Jean Maillard
-  - Benoît Sagot
+  - Michael Anugraha
+  - David Anugraha
+  - Catherine Arnett
+  - Yeshil Bangera
+  - Mithil Bangera
+  - Weerayut Buaphet
+  - Laurie Burchell
+  - Kranti Chalamalasetti
+  - Leshem Choshen
   - Thibault Clérice
+  - Rasul Dent
+  - Konstantin Dobler
+  - Karan Dua
+  - Dmitry Gaynullin
+  - Tommaso Green
+  - Nuhu Ibrahim
+  - Joseph Marvin Imperial
+  - Genta Indra Winata
+  - Amr Keleg
+  - Kun Kerdthaisong
+  - İlker Kesen
+  - Jun Kevin
+  - Yiyuan Li
+  - Sarah K. K. Luger
+  - Vukosi N. Marivate
+  - Rafael Mosquera
+  - Shamsuddeen Muhammad
+  - Faisal Muhammad Adam
   - Kenton Murray
-  - Sarah Luger
+  - Ahmad Mustafid
+  - Hamada Nayel
+  - Khang Nguyen
+  - Shu Okabe
+  - Pedro Ortiz Suarez
+  - Malte Ostendorff
+  - Srikant Panda
+  - Hitesh Laxmichand Patel
+  - Vallerie putra
+  - Muhammad Ravi Shulthan Habibi
+  - Mattes Ruckdeschel
+  - Daniel Ruffinelli
+  - Benoît Sagot
+  - Jakhongir Saydaliev
+  - Pavel Stepachev
+  - Damian Stewart
+  - Sotaro Takeshita
+  - Filbert Aurelian Tjiaranata
+  - Atnafu Lambebo Tonja
+  - Yassine Toughrai
+  - Sowmya Vajjala
+  - Rob van der Goot
+  - Azmine Toushik Wasi
+  - Tack Wong
+  - Andrew Yates
+  - Seid Muhie Yimam
+  - Mike Zhang
+  - Ej Zhou
   year: 2026
   venue: 'Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume
     1: Long Papers)'
   type: conference
-  doi: 10.48550/arxiv.2601.18026
-  url: https://www.semanticscholar.org/paper/08aebd9f6d3550fe2ac3d0c0bc0673c2de6eec2c
-  arxiv: '2601.18026'
+  doi: 10.48448/zaqm-d641
+  url: https://openalex.org/W7168482609
   sources:
+  - openalex
   - semanticscholar
+  arxiv: '2601.18026'
   anthology: https://aclanthology.org/2026.acl-long.1527/
-  doi_url: https://doi.org/10.48550/arxiv.2601.18026
+  doi_url: https://doi.org/10.48448/zaqm-d641
 - title: 'DExtER: A Dashboard for the Extraction of Extremist Right-wing posts'
   authors:
   - Rudy Alexandro Garrido Veliz
@@ -196,12 +205,77 @@
   - Martin Semmann
   year: 2026
   venue: Gesellschaft für Informatik (GI)
-  type: journal
+  type: conference
   doi: 10.18420/delfi2026_30
   url: https://openalex.org/W7206199676
   sources:
   - openalex
+  - semanticscholar
   doi_url: https://doi.org/10.18420/delfi2026_30
+- title: Do Language Models Understand Igbo Culture? Beyond Multiple Choice
+  authors:
+  - Blessing Ngozi Uzor
+  - Valdini Douglace Lemofouet
+  - Paula Chikaodinaka Anyanwu
+  - Mmesoma Peace Orji
+  - Danielle Blanche Kapsa
+  - Tassallah Abdullahi
+  - Clemencia Siro
+  - Idris Abdulmumin
+  - Seid Muhie Yimam
+  - Shamsuddeen Hassan Muhammad
+  year: 2026
+  venue: arXiv
+  type: preprint
+  doi: 10.48550/arxiv.2610.35168
+  url: https://openalex.org/W7223795628
+  pdf: https://arxiv.org/pdf/2610.35168
+  sources:
+  - openalex
+  - semanticscholar
+  arxiv: '2610.35168'
+  doi_url: https://doi.org/10.48550/arxiv.2610.35168
+- title: Enhancing Multi-Label Emotion Analysis and Corresponding Intensities for Ethiopian Languages
+  authors:
+  - Tadesse Destaw Belay
+  - Dawit Ketema Gete
+  - Abinew Ali Ayele
+  - Olga Kolesnikova
+  - Iqra Ameer
+  - Grigori Sidorov
+  - Seid Muhie Yimam
+  year: 2026
+  venue: Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC 2026)
+  type: conference
+  doi: 10.63317/4a4fd8aj2q2a
+  url: https://openalex.org/W7160038005
+  pdf: http://www.lrec-conf.org/proceedings/lrec2026/pdf/2026.lrec2026-1.639.pdf
+  sources:
+  - openalex
+  - semanticscholar
+  arxiv: '2503.18253'
+  doi_url: https://doi.org/10.63317/4a4fd8aj2q2a
+- title: Explainable Emotion and Mental Health Reasoning in Large Language Models Using Theories of Emotion
+  authors:
+  - Tadesse Destaw Bela
+  - Iqra Ameer
+  - Helena Gomez Adorno
+  - Alexander F. Gelbukh
+  - Eusebio Ricardez Vázquez
+  - Olga Kolesnikova
+  - Grigori Sidorov
+  - Seid Muhie Yimam
+  year: 2026
+  venue: arXiv
+  type: preprint
+  doi: 10.48550/arxiv.2611.29628
+  url: https://openalex.org/W7239359788
+  pdf: https://arxiv.org/pdf/2611.29628
+  sources:
+  - openalex
+  - semanticscholar
+  arxiv: '2611.29628'
+  doi_url: https://doi.org/10.48550/arxiv.2611.29628
 - title: 'Full Fine-Tuning vs. Parameter-Efficient Adaptation for Low-Resource African ASR: A Controlled
     Study with Whisper-Small'
   authors:
@@ -213,7 +287,7 @@
   - Seid Muhie Yimam
   - Shamsuddeen Hassan Muhammad
   year: 2026
-  venue: Proceedings of the 7th Workshop on African Natural Language Processing (AfricaNLP 2026)
+  venue: Workshop on African Natural Language Processing (AfricaNLP)
   type: workshop
   doi: 10.18653/v1/2026.africanlp-main.19
   url: https://openalex.org/W7140148575
@@ -223,6 +297,41 @@
   - semanticscholar
   anthology: https://aclanthology.org/2026.africanlp-main.19/
   doi_url: https://doi.org/10.18653/v1/2026.africanlp-main.19
+- title: 'Innovative health intervention for Ethiopian migrant domestic workers in the Middle East: Overview
+    of the INNOVETH programme'
+  authors:
+  - Kassahun Habtamu
+  - Abdu Kedir Seid
+  - Dawit Abebe
+  - Berhanu Seyoum
+  - Samrawit Solomon
+  - Seid Muhie Yimam
+  - Haimanot Disassa
+  - Yoseph Addisu
+  - Mohammed Sanni Ali
+  year: 2026
+  venue: Research Square
+  type: preprint
+  doi: 10.21203/rs.3.rs-10744935/v1
+  url: https://openalex.org/W7220739447
+  pdf: https://www.researchsquare.com/article/rs-10744935/latest.pdf
+  sources:
+  - openalex
+  doi_url: https://doi.org/10.21203/rs.3.rs-10744935/v1
+- title: Innovative Pathways for Equitable Access to Medical Knowledge for maternal and child health care
+  authors:
+  - Katrin Stierand
+  - Martin Semmann
+  - Seid Muhie Yimam
+  - Rahel Bekele Teklegiorgis
+  year: 2026
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+  type: preprint
+  doi: 10.5281/zenodo.18860258
+  url: https://openalex.org/W7133535397
+  sources:
+  - openalex
+  doi_url: https://doi.org/10.5281/zenodo.18860258
 - title: 'LexiMCH: A Bilingual Medical Knowledge Lexicon for Maternal and Child Healthcare in Low-Resource
     Languages and Healthcare Environments'
   authors:
@@ -255,11 +364,14 @@
   - S. Yimam
   - Shamsuddeen Hassan Muhammad
   year: 2026
+  venue: arXiv.org
   type: preprint
+  doi: 10.48550/arxiv.2608.14626
   url: https://www.semanticscholar.org/paper/6da090fd6f3ca6292195f20a73d5dbfda49b2222
   arxiv: '2608.14626'
   sources:
   - semanticscholar
+  doi_url: https://doi.org/10.48550/arxiv.2608.14626
 - title: 'Media Framing Analysis of Ethiopian Conflict: An Approach Combining MAXQDA and NLP for Low-resource
     Languages'
   authors:
@@ -274,48 +386,13 @@
 - title: 'POLAR: A Benchmark for Multilingual, Multicultural, and Multi-Event Online Polarization'
   authors:
   - Association for Computational Linguistics 2026
-  - Idris Abdulmumin
-  - Cengiz Acarturk
-  - Ibrahim Said Ahmad
-  - Syed Ishtiaque Ahmed
-  - Özge Alaçam
-  - Firoj Alam
-  - Ali, Adem
-  - Saba Anwar
-  - Md. Arfeen Zeeshan
-  - Abinew Ali Ayele
-  - Ihsan Ayyub Qazi
-  - Chris Biemann
-  - Tanmoy Chakraborty
-  - Alessandra Teresa Cignarella
-  - Simona Frenda
   - Robert Geislinger
-  - Md Arid Hasan
-  - Aisha Jabr
-  - Satya Keerthi
-  - Dheeraj Kodati
-  - Sarah N. Kohail
-  - Aung Kyaw Htet
-  - Sahar Moradizeyveh
-  - Shamsuddeen Hassan Muhammad
+  - Sara Kohail
+  - Many More
   - Usman Naseem
-  - Nelson O. Onyango
-  - Shantipriya Parida
-  - Kritesh Rauniyar
   - Juan Ren
-  - Oleg Rogov
-  - P Sam Sahil
-  - Martin Semmann
-  - Clemencia Siro
-  - Marco Antonio Stranisci
-  - Surendrabikram Thapa
-  - Yekyaw Thu
-  - Elena Tutubalina
   - Rudy Garrido Veliz
-  - Wang, Xintong
-  - Lilian Wanzare
   - Seid Muhie Yimam
-  - Yiran Zhang
   year: 2026
   venue: 'Findings of the Association for Computational Linguistics: ACL 2026'
   type: conference
@@ -329,6 +406,30 @@
   award: Best Paper Award, EEUCA 2026 @ ACL 2026
   anthology: https://aclanthology.org/2026.findings-acl.1433/
   doi_url: https://doi.org/10.18653/v1/2026.findings-acl.1433
+- title: 'Red-Teaming Large Language Models in Low-Resource African Languages: A Case Study of Yoruba
+    and Nigerian Pidgin'
+  authors:
+  - Paula Chikaodinaka Anyanwu
+  - Valdini Douglace Lemofouet
+  - Blessing Ngozi Uzor
+  - Ifeoluwa Dorcas Awotunde
+  - Danielle Blanche Kapsa
+  - Tassallah Abdullahi
+  - Clemencia Siro
+  - Idris Abdulmumin
+  - Seid Muhie Yimam
+  - Shamsuddeen Hassan Muhammad
+  year: 2026
+  venue: arXiv
+  type: preprint
+  doi: 10.48550/arxiv.2610.39590
+  url: https://openalex.org/W7224922142
+  pdf: https://arxiv.org/pdf/2610.39590
+  sources:
+  - openalex
+  - semanticscholar
+  arxiv: '2610.39590'
+  doi_url: https://doi.org/10.48550/arxiv.2610.39590
 - title: 'Revisiting German Complex Word Identification: Contextualized LLMs and Feature Injection'
   authors:
   - Thorben Schomacker
@@ -373,9 +474,9 @@
 - title: 'SemEval-2026 Task 9: Detecting Multilingual, Multicultural and Multievent Online Polarization'
   authors:
   - Usman Naseem
-  - Robert Geislinger
-  - Juan Ren
-  - Sarah Kohail
+  - R. Geislinger
+  - Ada Ren
+  - S. Kohail
   - Rudy Alexandro Garrido Veliz
   - P SAM SAHIL
   - Yi-Ran Zhang
@@ -394,11 +495,11 @@
   - Dheeraj Kodati
   - Sahar Moradizeyveh
   - Firoj Alam
-  - Ye Kyaw Thu
+  - Y. Thu
   - Shantipriya Parida
-  - I. Qazi
+  - I. A. Qazi
   - L. Wanzare
-  - N. O. Onyango
+  - Nelson Odhiambo
   - Clemencia Siro
   - Ibrahim Said Ahmad
   - Adem Chanie Ali
@@ -435,7 +536,7 @@
   - Shamsuddeen Hassan Muhammad
   - Seid Muhie Yimam
   year: 2026
-  venue: arXiv (Cornell University)
+  venue: arXiv
   type: preprint
   doi: 10.48550/arxiv.2608.11146
   url: https://openalex.org/W7202300777
@@ -445,23 +546,44 @@
   - semanticscholar
   arxiv: '2608.11146'
   doi_url: https://doi.org/10.48550/arxiv.2608.11146
+- title: 'The State of Large Language Models for African Languages: Progress and Challenges'
+  authors:
+  - Kedir Yassin Hussen
+  - Walelign Tewabe Sewunetie
+  - Abinew Ali Ayele
+  - Sukairaj Hafiz Imam
+  - Shamsuddeen Hassan Muhammad
+  - Seid Muhie Yimam
+  year: 2026
+  venue: Proceedings of the Deep Learning Indaba 2025 Research Track, Proceedings of Machine Learning
+    Research, Volume 302, pages 1–27
+  type: conference
+  doi: 10.48550/arxiv.2506.02280
+  url: https://proceedings.mlr.press/v302/hussen26a.html
+  pdf: https://raw.githubusercontent.com/mlresearch/v302/main/assets/hussen26a/hussen26a.pdf
+  sources:
+  - openalex
+  - semanticscholar
+  arxiv: '2506.02280'
+  award: Best Paper Award, Deep Learning Indaba 2025
+  doi_url: https://doi.org/10.48550/arxiv.2506.02280
 - title: 'Trust but Check: LLM-Assisted Review of Human Translations in African Languages'
   authors:
   - Tadesse Destaw Belay
   - Henok Biadglign Ademtew
   - Idris Abdulmumin
   - Sukairaj Hafiz Imam
-  - Abubakar Juma Chilala
+  - A. Chilala
   - Godfred Agyapong
   - C. Mbonu
   - B. Ovu
-  - Catherine Nana
+  - C. Nana
   - Nyaah Essuman
   - Alfred Malengo Kondoro
   - Sonia Adhiambo
   - D. Abolade
   - Ponts’o Mpholle
-  - Nicholaus Ladislaus
+  - N. Ladislaus
   - Saminu Mohammad Aliyu
   - Gal Samuel
   - Fabrice Hakuzimana
@@ -472,7 +594,7 @@
   - T. O. Abiola
   - K. Yassin
   - Hussen
-  - I. Said
+  - Ibrahim Saïd
   - 18 Ahmad
   - V. Otiende
   - S. Yimam
@@ -488,12 +610,13 @@
 - title: 'A Case Against Implicit Standards: Homophone Normalization in Machine Translation for Languages
     that use the Ge’ez Script.'
   authors:
-  - Hellina Hailu Nigatu
-  - Atnafu Lambebo Tonja
-  - Henok Biadglign Ademtew
-  - Hizkiel Mitiku Alemayehu
-  - Negasi Haile Abadi
+  - Association for Computational Linguistics 2025
+  - Abadi, Negasi
+  - Ademtew, Henok
   - Tadesse Destaw Belay
+  - Mitiku Alemayehu, Hizkiel
+  - Hellina Hailu Nigatu
+  - Tonja, Atnafu
   - Seid Muhie Yimam
   year: 2025
   venue: Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing
@@ -511,7 +634,7 @@
   authors:
   - Sören Spiegel
   - S. Yimam
-  - Philipp Breitfeld
+  - P. Breitfeld
   - F. Ückert
   year: 2025
   venue: KONVENS 2025
@@ -528,25 +651,25 @@
   - David Ifeoluwa Adelani
   - Ibrahim Said Ahmad
   - Saminu Mohammad Aliyu
-  - Nelson Odhiambo Onyango
-  - Lilian Wanzare
-  - Samuel Rutunda
-  - Lukman Jibril Aliyu
-  - Esubalew Alemneh
-  - Oumaima Hourrane
-  - Hagos Tesfahun Gebremichael
-  - Ismail, Elyas Abdi
-  - Meriem Beloucif
-  - Ebrahim Chekol Jibril
+  - Paul Röttger
+  - Abigail Oppong
   - Andiswa Bukula
+  - Chiamaka Ijeoma Chukwuneke
+  - Ebrahim Chekol Jibril
+  - Elyas Abdi Ismail
+  - Esubalew Alemneh
+  - Hagos Tesfahun Gebremichael
+  - Lukman Jibril Aliyu
+  - Meriem Beloucif
+  - Oumaima Hourrane
   - Rooweither Mabuya
   - Salomey Osei
-  - Abigail Oppong
+  - Samuel Rutunda
   - Tadesse Destaw Belay
   - Tadesse Kebede Guge
   - Tesfa Tegegne Asfaw
-  - Chiamaka Ijeoma Chukwuneke
-  - Paul Röttger
+  - Lilian Wanzare
+  - Nelson Odhiambo
   - Seid Muhie Yimam
   - Nedjma Djouhra Ousidhoum
   year: 2025
@@ -564,13 +687,14 @@
   doi_url: https://doi.org/10.18653/v1/2025.naacl-long.92
 - title: 'AfroXLMR-Social: Adapting Pre-trained Language Models for African Languages Social Media Text'
   authors:
-  - Tadesse Destaw Belay
-  - Israel Abebe Azime
-  - Ibrahim Said Ahmad
-  - David Ifeoluwa Adelani
+  - Association for Computational Linguistics 2025
   - Idris Abdulmumin
+  - David Ifeoluwa Adelani
+  - Ahmad, Ibrahim Said
   - Abinew Ali Ayele
-  - Shamsuddeen Hassan Muhammad
+  - Israel Abebe Azime
+  - Belay, Tadesse Destaw
+  - Muhammad, Shamsuddeen Hassan
   - Seid Muhie Yimam
   year: 2025
   venue: 'Findings of the Association for Computational Linguistics: EMNLP 2025'
@@ -611,7 +735,7 @@
   - Seid Muhie Yimam
   - Shamsuddeen Hassan Muhammad
   year: 2025
-  venue: arXiv (Cornell University)
+  venue: arXiv
   type: preprint
   doi: 10.48550/arxiv.2510.01145
   url: https://openalex.org/W4414810696
@@ -633,18 +757,18 @@
   - Muhammad Yahuza Bello
   - Shamsuddeen Hassan Muhammad
   year: 2025
-  venue: Proceedings of the Sixth Workshop on African Natural Language Processing (AfricaNLP 2025)
+  venue: Workshop on African Natural Language Processing (AfricaNLP)
   type: workshop
   doi: 10.18653/v1/2025.africanlp-1.13
   url: https://openalex.org/W4412889335
-  pdf: https://arxiv.org/pdf/2505.11690
+  pdf: https://aclanthology.org/2025.africanlp-1.13.pdf
   sources:
   - openalex
   - semanticscholar
   arxiv: '2505.11690'
   anthology: https://aclanthology.org/2025.africanlp-1.13/
   doi_url: https://doi.org/10.18653/v1/2025.africanlp-1.13
-- title: 'CULEMO: Cultural Lenses on Emotion -- Benchmarking LLMs for Cross-Cultural Emotion Understanding'
+- title: 'CULEMO: Cultural Lenses on Emotion - Benchmarking LLMs for Cross-Cultural Emotion Understanding'
   authors:
   - Tadesse Destaw Belay
   - Ahmed Haj Ahmed
@@ -659,31 +783,13 @@
   type: conference
   doi: 10.18653/v1/2025.acl-long.925
   url: https://openalex.org/W4412944960
-  pdf: https://arxiv.org/pdf/2503.10688
+  pdf: https://aclanthology.org/2025.acl-long.925.pdf
   sources:
   - openalex
   - semanticscholar
   arxiv: '2503.10688'
   anthology: https://aclanthology.org/2025.acl-long.925/
   doi_url: https://doi.org/10.18653/v1/2025.acl-long.925
-- title: Enhancing Multi-Label Emotion Analysis and Corresponding Intensities for Ethiopian Languages
-  authors:
-  - Tadesse Destaw Belay
-  - Dawit Ketema Gete
-  - A. Ayele
-  - O. Kolesnikova
-  - Iqra Ameer
-  - G. Sidorov
-  - S. Yimam
-  year: 2025
-  venue: Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC 2026)
-  type: conference
-  doi: 10.48550/arxiv.2503.18253
-  url: https://www.semanticscholar.org/paper/751a23ec4073f146c8e7de9ed19fc0812177230d
-  arxiv: '2503.18253'
-  sources:
-  - semanticscholar
-  doi_url: https://doi.org/10.48550/arxiv.2503.18253
 - title: 'Evaluating Deep Learning Models for African Wildlife Image Classification: From DenseNet to
     Vision Transformers'
   authors:
@@ -806,7 +912,7 @@
   - Jörg Forthmann
   - Seid Muhie Yimam
   year: 2025
-  venue: arXiv (Cornell University)
+  venue: arXiv
   type: preprint
   doi: 10.48550/arxiv.2506.09947
   url: https://openalex.org/W4417308986
@@ -844,7 +950,7 @@
   - Amit Ronen
   - Abinew Ali Ayele
   - Naquee Rizwan
-  - Schneider, Florian
+  - Florian Schneider
   - Xintong Wang
   - Seid Muhie Yimam
   - Daniil Moskovskiy
@@ -865,28 +971,6 @@
   arxiv: '2412.11691'
   anthology: https://aclanthology.org/2025.coling-main.535/
   doi_url: https://doi.org/10.48550/arxiv.2412.11691
-- title: Overview of the Multilingual Text Detoxification Task at PAN 2024
-  authors:
-  - Daryna Dementieva
-  - Daniil Moskovskiy
-  - N. Babakov
-  - A. Ayele
-  - Naquee Rizwan
-  - Florian Schneider
-  - Xintong Wang
-  - S. Yimam
-  - Dmitry Ustalov
-  - Elisei Stakovskii
-  - Alisa Smirnova
-  - A. Elnagar
-  - Animesh Mukherjee
-  - Alexander Panchenko
-  year: 2025
-  venue: Working Notes of the Conference and Labs of the Evaluation Forum (CLEF 2024)
-  type: workshop
-  url: https://www.semanticscholar.org/paper/60731ccbf8f8b99062ebf9cb39986b4cd08a1d60
-  sources:
-  - semanticscholar
 - title: 'SemEval-2025 Task 11: Bridging the Gap in Text-Based Emotion Detection'
   authors:
   - Shamsuddeen Hassan Muhammad
@@ -896,7 +980,7 @@
   - Jan Philip Wahle
   - T. Ruas
   - Meriem Beloucif
-  - Christine de Kock
+  - C. de Kock
   - Tadesse Destaw Belay
   - Ibrahim Said Ahmad
   - Nirmal Surange
@@ -943,13 +1027,13 @@
 - title: 'The Rise of AfricaNLP: Contributions, Contributors, and Community Impact (2005-2025)'
   authors:
   - Tadesse Destaw Belay
-  - Kedir Yassin Hussen
+  - K. Hussen
   - Sukairaj Hafiz Imam
   - Ibrahim Said Ahmad
   - Isa Inuwa-Dutse
   - Abrham Belete Haile
   - G. Sidorov
-  - Iqra Ameer
+  - I. Ameer
   - Idris Abdulmumin
   - Tajuddeen Gwadabe
   - V. Marivate
@@ -963,38 +1047,17 @@
   sources:
   - semanticscholar
   doi_url: https://doi.org/10.48550/arxiv.2509.25477
-- title: 'The State of Large Language Models for African Languages: Progress and Challenges'
-  authors:
-  - Kedir Yassin Hussen
-  - Walelign Tewabe Sewunetie
-  - Abinew Ali Ayele
-  - Sukairaj Hafiz Imam
-  - Shamsuddeen Hassan Muhammad
-  - Seid Muhie Yimam
-  year: 2025
-  venue: Proceedings of the Deep Learning Indaba 2025 Research Track, Proceedings of Machine Learning
-    Research, Volume 302, pages 1–27
-  type: conference
-  doi: 10.48550/arxiv.2506.02280
-  url: https://proceedings.mlr.press/v302/hussen26a.html
-  pdf: https://raw.githubusercontent.com/mlresearch/v302/main/assets/hussen26a/hussen26a.pdf
-  sources:
-  - openalex
-  - semanticscholar
-  arxiv: '2506.02280'
-  award: Best Paper Award, Deep Learning Indaba 2025
-  doi_url: https://doi.org/10.48550/arxiv.2506.02280
 - title: 'Whispering in Amharic: Fine-tuning Whisper for Low-resource Language'
   authors:
   - Dawit Ketema Gete
   - B. Ahmed
   - Tadesse Destaw Belay
-  - Yohannes Ejigu
+  - Yohannes Ayana Ejigu
   - Sukairaj Hafiz Imam
   - Alemu Belay Tessema
   - Mohammed Oumer Adem
-  - Tadesse Amare Belay
-  - Robert Geislinger
+  - T. Belay
+  - R. Geislinger
   - Umma Aliyu Musa
   - Martin Semmann
   - Shamsuddeen Hassan Muhammad
@@ -1027,17 +1090,24 @@
   pdf: /files/Deep_Learning_Indaba_Poster2024.pdf
   sources:
   - manual
-- title: Amharic Sentiment Analysis
+- title: 'ARDIAS: AI-Enhanced Research Management, Discovery, and Advisory System'
   authors:
+  - Debayan Banerjee
   - Seid Muhie Yimam
+  - Sushil Awale
+  - Chris Biemann
   year: 2024
-  venue: TIB Data Manager
-  type: other
-  doi: 10.57702/zdh6i0ga
-  url: https://openalex.org/W7118487568
+  venue: Proceedings of the Workshop on Scientific Document Understanding co-located with the 37th AAAI
+    Conference on Artificial Intelligence (SDU@AAAI-23), CEUR Workshop Proceedings Vol-3656
+  type: workshop
+  doi: 10.48550/arxiv.2301.10577
+  url: https://openalex.org/W4318241714
+  pdf: https://ceur-ws.org/Vol-3656/paper4.pdf
   sources:
   - openalex
-  doi_url: https://doi.org/10.57702/zdh6i0ga
+  - semanticscholar
+  arxiv: '2301.10577'
+  doi_url: https://doi.org/10.48550/arxiv.2301.10577
 - title: 'BLEnD: A Benchmark for LLMs on Everyday Knowledge in Diverse Cultures and Languages'
   authors:
   - Junho Myung
@@ -1067,7 +1137,6 @@
   type: conference
   doi: 10.52202/079017-2483
   url: https://openalex.org/W4415797205
-  pdf: https://arxiv.org/pdf/2406.09948
   sources:
   - openalex
   - semanticscholar
@@ -1088,7 +1157,7 @@
   - Chris Biemann
   - Animesh Mukherjee
   year: 2024
-  venue: arXiv (Cornell University)
+  venue: arXiv
   type: preprint
   doi: 10.48550/arxiv.2406.19543
   url: https://openalex.org/W4400222424
@@ -1101,15 +1170,17 @@
 - title: Detecting Hate Speech in Amharic Using Multimodal Analysis of Social Media Memes
   authors:
   - Melese Ayichlie Jigar
-  - A. Ayele
-  - S. Yimam
-  - Christian Biemann
+  - Abinew Ali Ayele
+  - Seid Muhie Yimam
+  - Chris Biemann
   year: 2024
   venue: Proceedings of the Fourth Workshop on Threat, Aggression & Cyberbullying @ LREC-COLING-2024
   type: workshop
   doi: 10.63317/3vffy9zhrm6n
-  url: https://www.semanticscholar.org/paper/60130f94e9dd791245626f86437cf1891ea0b902
+  url: https://openalex.org/W7131790681
+  pdf: http://www.lrec-conf.org/proceedings/lrec-coling-2024/trac/pdf/2024.trac-1.10.pdf
   sources:
+  - openalex
   - semanticscholar
   anthology: https://aclanthology.org/2024.trac-1.10/
   doi_url: https://doi.org/10.63317/3vffy9zhrm6n
@@ -1119,7 +1190,7 @@
   - Mitiku Yohannes Fuge
   - A. Tonja
   - Tadesse Destaw Belay
-  - A. Wassie
+  - Aman Kassahun Wassie
   - Eyasu Shiferaw
   - Yonas Chanie
   - W. Sewunetie
@@ -1150,35 +1221,35 @@
   venue: Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language
     Resources and Evaluation (LREC-COLING 2024)
   type: conference
-  doi: 10.48550/arxiv.2403.13737
-  url: https://openalex.org/W4393063826
-  pdf: https://arxiv.org/pdf/2403.13737
+  doi: 10.63317/3xseji2kaeg2
+  url: https://openalex.org/W7131783923
+  pdf: http://www.lrec-conf.org/proceedings/lrec-coling-2024/pdf/2024.main-1.561.pdf
   sources:
   - openalex
   - semanticscholar
   arxiv: '2403.13737'
   anthology: https://aclanthology.org/2024.lrec-main.561/
-  doi_url: https://doi.org/10.48550/arxiv.2403.13737
+  doi_url: https://doi.org/10.63317/3xseji2kaeg2
 - title: 'Exploring Boundaries and Intensities in Offensive and Hate Speech: Unveiling the Complex Spectrum
     of Social Media Discourse'
   authors:
   - Abinew Ali Ayele
-  - Esubalew Alemneh Jalew
+  - Esubalew Alemneh
   - Adem Chanie Ali
   - Seid Muhie Yimam
   - Chris Biemann
   year: 2024
   venue: Proceedings of the Fourth Workshop on Threat, Aggression & Cyberbullying @ LREC-COLING-2024
   type: workshop
-  doi: 10.48550/arxiv.2404.12042
-  url: https://openalex.org/W4394973525
-  pdf: https://arxiv.org/pdf/2404.12042
+  doi: 10.63317/35nkeap5ywdm
+  url: https://openalex.org/W7131779088
+  pdf: http://www.lrec-conf.org/proceedings/lrec-coling-2024/trac/pdf/2024.trac-1.17.pdf
   sources:
   - openalex
   - semanticscholar
   arxiv: '2404.12042'
   anthology: https://aclanthology.org/2024.trac-1.17/
-  doi_url: https://doi.org/10.48550/arxiv.2404.12042
+  doi_url: https://doi.org/10.63317/35nkeap5ywdm
 - title: Gender Bias Evaluation in Machine Translation for Amharic, Tigrigna, and Afaan Oromoo
   authors:
   - W. Sewunetie
@@ -1201,7 +1272,7 @@
   - Seid Muhie Yimam
   - Yaregal Assabie
   year: 2024
-  venue: arXiv (Cornell University)
+  venue: arXiv
   type: preprint
   doi: 10.48550/arxiv.2408.03849
   url: https://openalex.org/W4403965720
@@ -1215,7 +1286,7 @@
     and Targets'
   authors:
   - A. Ayele
-  - Esubalew alemneh Jalew
+  - Esubalew Alemneh Jalew
   - Adem Chanie
   - S. Yimam
   year: 2024
@@ -1293,6 +1364,30 @@
   - openalex
   - semanticscholar
   doi_url: https://doi.org/10.1007/978-3-031-71908-0_11
+- title: Overview of the Multilingual Text Detoxification Task at PAN 2024
+  authors:
+  - Daryna Dementieva
+  - Daniil Moskovskiy
+  - Nikolay Babakov
+  - Abinew Ali Ayele
+  - Naquee Rizwan
+  - Florian Schneider
+  - Xintong Wang
+  - Seid Muhie Yimam
+  - Dmitry Ustalov
+  - Elisei Stakovskii
+  - Alisa Smirnova
+  - Ashraf Elnagar
+  - Animesh Mukherjee
+  - Alexander Panchenko
+  year: 2024
+  venue: Working Notes of the Conference and Labs of the Evaluation Forum (CLEF 2024)
+  type: workshop
+  url: https://openalex.org/W7239483544
+  pdf: https://ceur-ws.org/Vol-3740/paper-223.pdf
+  sources:
+  - openalex
+  - semanticscholar
 - title: Pruning Literals for Highly Efficient Explainability at Word Level
   authors:
   - Rohan Kumar Yadav
@@ -1301,11 +1396,11 @@
   - Lei Jiao
   - Seid Muhie Yimam
   year: 2024
-  venue: 2024 International Symposium on the Tsetlin Machine (ISTM)
+  venue: International Symposium on the Tsetlin Machine (ISTM)
   type: conference
   doi: 10.1109/istm62799.2024.10931519
   url: https://openalex.org/W4408779454
-  pdf: http://arxiv.org/pdf/2411.04557
+  pdf: https://arxiv.org/pdf/2411.04557
   sources:
   - openalex
   - semanticscholar
@@ -1322,7 +1417,7 @@
   - Alham Fikri Aji
   - Vladimir Araujo
   - Meriem Beloucif
-  - Christine de Kock
+  - C. de Kock
   - Oumaima Hourrane
   - Manish Shrivastava
   - Thamar Solorio
@@ -1379,10 +1474,10 @@
   authors:
   - Nedjma Djouhra Ousidhoum
   - Shamsuddeen Hassan Muhammad
-  - Mahmoud A. Abdalla
+  - Mohamed Abdalla
   - Idris Abdulmumin
   - Ibrahim Said Ahmad
-  - Ahuja, Sanchit
+  - Sanchit Ahuja
   - Alham Fikri Aji
   - Vladimir Araujo
   - Abinew Ali Ayele
@@ -1407,15 +1502,14 @@
   year: 2024
   venue: 'Findings of the Association for Computational Linguistics: ACL 2024'
   type: conference
-  doi: 10.18653/v1/2024.findings-acl.147
-  url: https://openalex.org/W4402684054
-  pdf: https://aclanthology.org/2024.findings-acl.147.pdf
+  doi: 10.48550/arxiv.2402.08638
+  url: https://openalex.org/W4391835319
+  pdf: https://arxiv.org/pdf/2402.08638
   sources:
   - openalex
   - semanticscholar
   arxiv: '2402.08638'
-  anthology: https://aclanthology.org/2024.findings-acl.147/
-  doi_url: https://doi.org/10.18653/v1/2024.findings-acl.147
+  doi_url: https://doi.org/10.48550/arxiv.2402.08638
 - title: Sentiment and Hate Speech Datasets for More Than 14 African Languages
   authors:
   - Seid Muhie Yimam
@@ -1444,7 +1538,7 @@
 - title: 'UHH at AVeriTeC: RAG for Fact-Checking with Real-World Claims'
   authors:
   - Özge Sevgili
-  - Irina Nikolaevna Nikishina
+  - Irina Nikishina
   - Seid Muhie Yimam
   - Martin Semmann
   - Chris Biemann
@@ -1459,7 +1553,7 @@
   - semanticscholar
   anthology: https://aclanthology.org/2024.fever-1.5/
   doi_url: https://doi.org/10.18653/v1/2024.fever-1.5
-- title: 'Uncovering the priorities of scientific research on sustainable development goals : A case study
+- title: 'Uncovering the priorities of scientific research on sustainable development goals: A case study
     in Ethiopia'
   authors:
   - Ayalew Kassahun
@@ -1508,17 +1602,18 @@
   - Nedjma Djouhra Ousidhoum
   - David Ifeoluwa Adelani
   - Seid Muhie Yimam
-  - Ibrahim Sa'id Ahmad
+  - Ibrahim Said Ahmad
   - Meriem Beloucif
   - Saif M. Mohammad
   - Sebastian Ruder
   - Oumaima Hourrane
+  - Alípio Jorge
   - Pavel Brazdil
-  - Felermino Dario Mario Ali
-  - David, Davis
+  - Felermino Ali
+  - Davis David
   - Salomey Osei
-  - Bello Shehu Bello
-  - Falalu Ibrahim
+  - Bello Shehu-Bello
+  - Falalu Ibrahim Lawan
   - Tajuddeen Gwadabe
   - Samuel Rutunda
   - Tadesse Belay
@@ -1527,55 +1622,19 @@
   - Sisay Adugna Chala
   - Hagos Tesfahun Gebremichael
   - Bernard Opoku
-  - Arthur, Steven
+  - Stephen Arthur
   year: 2023
   venue: Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing
   type: conference
   doi: 10.18653/v1/2023.emnlp-main.862
   url: https://openalex.org/W4389523860
-  pdf: https://arxiv.org/pdf/2302.08956
+  pdf: http://arxiv.org/pdf/2302.08956
   sources:
   - openalex
   - semanticscholar
   arxiv: '2302.08956'
   anthology: https://aclanthology.org/2023.emnlp-main.862/
   doi_url: https://doi.org/10.18653/v1/2023.emnlp-main.862
-- title: 'AmhEn: Amharic-English Large Parallel Corpus for Machine Translation'
-  authors:
-  - Atnafu Lambebo Tonja
-  - Tadesse Destaw Belay
-  - Olga Kolesnikova
-  - Seid Muhie Yimam
-  - Abinew Ali Ayele
-  - Grigori Sidorov
-  - Alexander F. Gelbukh
-  year: 2023
-  venue: Research Square
-  type: preprint
-  doi: 10.21203/rs.3.rs-2494763/v1
-  url: https://openalex.org/W4317794984
-  pdf: https://www.researchsquare.com/article/rs-2494763/latest.pdf
-  sources:
-  - openalex
-  doi_url: https://doi.org/10.21203/rs.3.rs-2494763/v1
-- title: 'ARDIAS: AI-Enhanced Research Management, Discovery, and Advisory System'
-  authors:
-  - Debayan Banerjee
-  - Seid Muhie Yimam
-  - Sushil Awale
-  - Chris Biemann
-  year: 2023
-  venue: Proceedings of the Workshop on Scientific Document Understanding co-located with the 37th AAAI
-    Conference on Artificial Intelligence (SDU@AAAI-23), CEUR Workshop Proceedings Vol-3656
-  type: workshop
-  doi: 10.48550/arxiv.2301.10577
-  url: https://openalex.org/W4318241714
-  pdf: http://arxiv.org/pdf/2301.10577
-  sources:
-  - openalex
-  - semanticscholar
-  arxiv: '2301.10577'
-  doi_url: https://doi.org/10.48550/arxiv.2301.10577
 - title: 'CodeAnno: Extending WebAnno with Hierarchical Document Level Annotation and Automation'
   authors:
   - Florian Schneider
@@ -1598,13 +1657,10 @@
   doi_url: https://doi.org/10.18653/v1/2023.eacl-demo.2
 - title: Exploring Amharic Hate Speech Data Collection and Classification Approaches
   authors:
-  - Language Technology Group, Universität Hamburg, Germany
   - Abinew Ali Ayele
   - Seid Muhie Yimam
-  - Language Technology Group, Universität Hamburg, Germany
   - Tadesse Destaw Belay
   - Chris Biemann
-  - Language Technology Group, Universität Hamburg, Germany
   year: 2023
   venue: Proceedings of the 14th International Conference on Recent Advances in Natural Language Processing
     (RANLP 2023)
@@ -1619,14 +1675,10 @@
   doi_url: https://doi.org/10.26615/978-954-452-092-2_006
 - title: Multilingual Racial Hate Speech Detection Using Transfer Learning
   authors:
-  - Language Technology Group, Universität Hamburg, Germany
   - Abinew Ali Ayele
   - Skadi Dinter
-  - Language Technology Group, Universität Hamburg, Germany
   - Seid Muhie Yimam
-  - Language Technology Group, Universität Hamburg, Germany
   - Chris Biemann
-  - Language Technology Group, Universität Hamburg, Germany
   year: 2023
   venue: Proceedings of the 14th International Conference on Recent Advances in Natural Language Processing
   type: conference
@@ -1665,7 +1717,7 @@
   - Idris Abdulmumin
   - Seid Muhie Yimam
   - David Ifeoluwa Adelani
-  - Ibrahim Sa'id Ahmad
+  - Ibrahim Said Ahmad
   - Nedjma Djouhra Ousidhoum
   - Abinew Ali Ayele
   - Saif M. Mohammad
@@ -1729,6 +1781,21 @@
   - openalex
   - semanticscholar
   doi_url: https://doi.org/10.1145/3490389
+- title: 'More Like This: Semantic Retrieval with Linguistic Information'
+  authors:
+  - Steffen Remus
+  - Gregor Wiedemann
+  - S. Anwar
+  - Fynn Petersen-Frey
+  - Seid Muhie Yimam
+  - Chris Biemann
+  year: 2022
+  venue: Proceedings of the 18th Conference on Natural Language Processing (KONVENS 2022)
+  type: conference
+  url: https://www.semanticscholar.org/paper/328c3bc7b4e378132431803014d0324de61d9c19
+  sources:
+  - semanticscholar
+  anthology: https://aclanthology.org/2022.konvens-1.19/
 - title: Question Answering Classification for Amharic Social Media Community Based Questions
   authors:
   - Tadesse Destaw
@@ -1874,7 +1941,7 @@
   - semanticscholar
   arxiv: '2011.01154'
   doi_url: https://doi.org/10.3390/fi13110275
-- title: 'MasakhaNER: Named Entity Recognition for African Languages'
+- title: 'MasakhaNER: Named entity recognition for African languages'
   authors:
   - David Ifeoluwa Adelani
   - Jade Abbott
@@ -1886,7 +1953,7 @@
   - Happy Buzaaba
   - Shruti Rijhwani
   - Sebastian Ruder
-  - Mayhew, Stephen
+  - Stephen Mayhew
   - Israel Abebe Azime
   - Shamsuddeen Hassan Muhammad
   - Chris Chinenye Emezue
@@ -1898,7 +1965,7 @@
   - Jesujoba Oluwadara Alabi
   - Seid Muhie Yimam
   - Tajuddeen Gwadabe
-  - Ezeani, Ignatius
+  - Ignatius Ezeani
   - Rubungo Andre Niyongabo
   - Jonathan Mukiibi
   - Verrah Otiende
@@ -1910,7 +1977,7 @@
   - Mofetoluwa Adeyemi
   - Gerald Muriuki
   - Emmanuel Anebi
-  - Chiamaka Chukwuneke
+  - Chiamaka Ijeoma Chukwuneke
   - Nkiruka Odu
   - Eric Peter Wairagala
   - Samuel Oyerinde
@@ -1922,17 +1989,17 @@
   - Deborah Nabagereka
   - Maurice Katusiime
   - Ayodele Awokoya
-  - MBOUP, Mouhamadane
+  - Mouhamadane Mboup
   - Dibora Gebreyohannes
   - Henok Tilaye
-  - Nwaike, Kelechi
+  - Kelechi Nwaike
   - Degaga Wolde
   - Faye, Abdoulaye
   - Blessing Sibanda
   - Orevaoghene Ahia
   - Bonaventure F. P. Dossou
   - Kelechi Ogueji
-  - Thierno Ibrahima DIOP
+  - Thierno, Ibrahima
   - Diallo, Abdoulaye
   - Adewale Akinfaderin
   - Tendai Marengereke
@@ -1948,6 +2015,517 @@
   - semanticscholar
   arxiv: '2103.11811'
   doi_url: https://doi.org/10.1162/tacl_a_00416
+- title: Proceedings of the 5th Workshop on Online Abuse and Harms (WOAH 2021)
+  authors:
+  - A. Bertie
+  - Lambert Douwe
+  - Aida Mostafazadeh Davani
+  - Douwe Kiela
+  - Mathias Lambert
+  - Bertie Vidgen
+  - Sarfaraz Syed
+  - Akhtar
+  - M. Alfano
+  - A. Caines
+  - A. Culotta
+  - Thomas Davidson
+  - Lucas Dixon
+  - Paula Fortuna
+  - Marco Guerini
+  - Alex Harris
+  - Christopher Homan
+  - Nishant Kambhatla
+  - Simon Fraser
+  - Brendan Kennedy
+  - Ralf Krestel
+  - Debora Nozza
+  - V. Patti
+  - Michal Ptaszynski
+  - B. Ross
+  - Laila Sprejer
+  - Tristan Thrush
+  - Sara Tonelli
+  - Avijit Vajpayee
+  - J. Van Hoboken
+  - Jing Xu
+  - Seung-Min Yoon
+  - Henry Weld
+  - Guang-Hao Huang
+  - Je-Ru Lee
+  - Tong Zhang
+  - Kun-Ze Wang
+  - Xin Guo
+  - Si-Qu Long
+  - Josiah Poon
+  - Caren Soyeon
+  - Han
+  - Milo Z. Trujillo
+  - Samuel Rosenblatt
+  - Guillermo De
+  - Anda Juregui
+  - E. Moog
+  - Pauline Samson
+  - L. Hbert-Dufresne
+  - Allison M. Roth
+  - A. Shvets
+  - Juan Soler
+  - Leo Wanner
+  - Thales Bertaglia
+  - Andreea Grigoriu
+  - M. Dumontier
+  - G. van Dijck
+  - Lambert Mathias
+  - Shao-Liang Nie
+  - Vinodkumar Prabhakaran
+  - Zeerak Waseem
+  - Piush Aggarwal
+  - M. Liman
+  - Darina Gold
+  - Torsten Racist
+  - Haris Bin
+  - I. Castro
+  - G. Tyson
+  - Vasiliki Kougia
+  - J. Pavlopoulos
+  - Sumer Singh
+  - Shen Li
+  - Ashish Vaswani
+  - Noam Shazeer
+  - N. Parmar
+  - J. Uszkoreit
+  - L. Jones
+  - A. Gomez
+  - Yi-Ming Yang
+  - J. Carbonell
+  - R. Salakhutdinov
+  - Q. Lê
+  - Xlnet
+  - Marcos Zampieri
+  - S. Malmasi
+  - Preslav Nakov
+  - Sara Rosenthal
+  - Noura Farra
+  - Ritesh Kumar
+  - Rong-Hang Zhu
+  - Xiao Jiang
+  - Jiasen Lu
+  - I. Abu
+  - Farha
+  - Walid Magdy
+  - Cristina Valerio Basile
+  - Elisabetta Bosco
+  - Debora Fersini
+  - Viviana Nozza
+  - F. Patti
+  - Manuel Rangel
+  - Paolo Pardo
+  - M. Rosso
+  - Sanguinetti
+  - M. Alvi
+  - A. Zisserman
+  - C. Nellker
+  - Betty van Aken
+  - J. Risch
+  - Alexander Lser
+  - Abdullah Awaysheh
+  - Jeffrey Wilcke
+  - Loren Franc Ois Elvinger
+  - Weiguo Rees
+  - Kurt Fan
+  - Zimmerman
+  - Gagan Bansal
+  - Besmira Nushi
+  - Ece Kamar
+  - E. Horvitz
+  - Daniel S. Weld
+  - Yue-Tong Bao
+  - Shi-Yu Chang
+  - R. Barzilay
+  - P. Bartlett
+  - M. Wegkamp
+  - Justin Cheng
+  - Michael S. Bernstein
+  - Cristian Danescu-Niculescu-Mizil
+  - J. Leskovec
+  - Corinna Cortes
+  - Giulia DeSalvo
+  - C. Gentile
+  - M. Mohri
+  - S. Yang
+  - Jesse Davis
+  - M. Goadrich
+  - J. Devlin
+  - Min Chang
+  - Ke-On Y. Lee
+  - K. Toutanova
+  - K. Dinakar
+  - R. Reichart
+  - H. Lieberman
+  - J. Li
+  - Jeffrey S. Sorensen
+  - Nithum Thain
+  - Lucy Vasserman
+  - Michael W. Dusenberry
+  - D. Tran
+  - EdwardK.K. Choi
+  - Jonas Kemp
+  - J. Nixon
+  - Ghassen Jerfel
+  - K. Heller
+  - An-Hu Dai
+  - Bassey Etim
+  - Yarin Gal
+  - Zoubin Ghahramani
+  - Chuan-Zhu Guo
+  - Geoff Pleiss
+  - Yu Sun
+  - Kilian Q. Weinberger
+  - Dan Hendrycks
+  - Kevin Gimpel
+  - Andrew Jesson
+  - S. Mindermann
+  - Uri Shalit
+  - Rabeeh Mahabadi
+  - Yonatan Belinkov
+  - James Henderson
+  - Benjamin Kompa
+  - Jasper Snoek
+  - A. Beam
+  - R. Krishnan
+  - Omesh Tickoo
+  - Alexander Balaji Lakshminarayanan
+  - Charles Pritzel
+  - Blundell
+  - Tsung-Yi Lin
+  - Priyansh Goyal
+  - Ross B. Girshick
+  - K. He
+  - Piotr Dollár
+  - J. Liu
+  - Zi-Xiu Lin
+  - Shreyas Padhy
+  - T. Weiss
+  - Balaji Lakshminarayanan
+  - J. Paisley
+  - M. Kioumourtzoglou
+  - Brent A. Coull
+  - Diego Moll
+  - Ben Hutchinson
+  - Jishnu Mukhoti
+  - Viveka Kulharia
+  - Amartya Sanyal
+  - Stuart Golodetz
+  - P. Torr
+  - P. Dokania
+  - Gregory Mahdi Pakdaman Naeini
+  - M. Cooper
+  - Hauskrecht
+  - J. Nam
+  - Hyuntak Cha
+  - Sun-Hee Ahn
+  - Jae-Seung Lee
+  - Jin-Woo Shin
+  - Yaniv Ovadia
+  - Emily Fertig
+  - Jie Ren
+  - Zachary Nado
+  - D. Sculley
+  - S. Nowozin
+  - Joshua V. Dillon
+  - Nafise Prasetya Ajie Utama
+  - Iryna Sadat Moosavi
+  - Gurevych
+  - Zhao Wang
+  - Ellery Wulczyn
+  - Yadollah Yaghoobzadeh
+  - Soroush Mehri
+  - Rémi Tachet Des Combes
+  - T. Hazen
+  - A. Sordoni
+  - Z. Yin
+  - Lian Xue
+  - Brian Hong
+  - A. Davison
+  - Lynne Kontostathis
+  - Edwards
+  - Xu-Hui Zhou
+  - Maarten Sap
+  - S. Swayamdipta
+  - Yein Choi
+  - Noah Smith
+  - Arup Baruah
+  - K. Das
+  - F. Barbhuiya
+  - K. Dey
+  - S. Bharti
+  - Korra Sathya Babu
+  - Sanjay Kumar
+  - Jena
+  - P. Burnap
+  - Matthew L. Williams
+  - Chetan Dalal
+  - Shivyansh Tandon
+  - A. Mukerjee
+  - Dana Warmsley
+  - M. Macy
+  - Ingmar Weber
+  - Bjrn Gambck
+  - U. Kumar
+  - Sikdar
+  - N. Gitari
+  - Zu-Ping Zhang
+  - Damien Hanyurwimfura
+  - Jun-Rong Long
+  - Atul Kr. Ojha
+  - Ping Liu
+  - Wen Li
+  - Li-Ze Zou
+  - Mary Mchugh
+  - Michele Corazza
+  - Stefano Menini
+  - A. Pinar
+  - R. Sprugnoli
+  - Elena Cabrio
+  - S. Villata
+  - J. Padilla
+  - Montani
+  - Marzieh Mozafari
+  - Reza Farahbakhsh
+  - N. Crespi
+  - Anna Schmidt
+  - Michael Wiegand
+  - Julian Schneider
+  - Roland Roller
+  - Peter Bourgonje
+  - Stefanie Hegele
+  - Georg Rehm
+  - Hajung Sohn
+  - Hyunju Lee
+  - Gregor Wiedemann
+  - Eugen Ruppert
+  - Raghav Jindal
+  - Chris Biemann
+  - Elisa Bassignana
+  - Valerio Basile
+  - M. Dadvar
+  - D. Trieschnigg
+  - R. Ordelman
+  - F. de
+  - Jong
+  - S. Nunes
+  - Antigoni-Maria Founta
+  - Constantinos Djouvas
+  - Despoina Chatzakou
+  - Ilias Leontiadis
+  - Jeremy Blackburn
+  - G. Stringhini
+  - A. Vakali
+  - M. Sirivianos
+  - N. Kourtellis
+  - Bahareh Radfar
+  - K. Shivaram
+  - L. Silva
+  - Mainack Mondal
+  - Denzil Correa
+  - Fabrcio Benevenuto
+  - R. Yla
+  - James Tausczik
+  - Pennebaker
+  - Stphan Tulkens
+  - Lisa Hilte
+  - E. Lodewyckx
+  - B. Verhoeven
+  - Walter Daelemans
+  - Leon Derczynski
+  - S. Baccianella
+  - Andrea Esuli
+  - F. Sebastiani
+  - M. Emily
+  - Batya Bender
+  - Friedman
+  - Emily M. Bender
+  - T. Gebru
+  - Angelina McMillan-Major
+  - Shmargaret Shmitchell
+  - Tommaso Caselli
+  - Jelena Mitrovi
+  - Inga Kartoziya
+  - M. Granitzer
+  - Michele Corazza
+  - Elena Cabrio
+  - S. Villata
+  - E. Fersini
+  - Paolo Rosso
+  - J. Golbeck
+  - Z. Ashktorab
+  - Rashad O. Banjo
+  - Alexandra Berlinger
+  - Siddharth Bhagwan
+  - Cody L. Buntain
+  - Paul Cheakalos
+  - Alicia A. Geller
+  - Quint Gergory
+  - R. Gnanasekaran
+  - Claudia Volpetti
+  - Eirini Ntoutsi
+  - Pavlos Fafalios
+  - U. Gadiraju
+  - Vasileios Iosifidis
+  - W. Nejdl
+  - M. Vidal
+  - S. Ruggieri
+  - F. Turini
+  - Symeon Papadopoulos
+  - Emmanouil Krasanakis
+  - I. Kompatsiaris
+  - K. Kinder-kurlanda
+  - Claudia Wagner
+  - F. Karimi
+  - M. Fernández
+  - Harith Alani
+  - B. Berendt
+  - Tina Kruegel
+  - C. Heinze
+  - Klaus Broelemann
+  - Gjergji Kasneci
+  - T. Tiropanis
+  - Steffen Staab
+  - M. Peters
+  - Mark Neumann
+  - M. Iyyer
+  - Matthew Gardner
+  - Christopher Clark
+  - Luke S. Zettlemoyer
+  - M. Túlio
+  - Ribeiro
+  - Carlos Guestrin
+  - Sameer Singh
+  - Marco Tulio Ribeiro
+  - Tong-Shuang Wu
+  - Anna Rogers
+  - Shashwath Hosur Ananthakrishna
+  - Anna Rumshisky
+  - Dallas Card
+  - Saadia Gabriel
+  - Liang Qin
+  - Dan Jurafsky
+  - Y. Tsvetkov
+  - Manaal Faruqui
+  - C. Dyer
+  - Illia Kaiser
+  - Polosukhin
+  - Dirk Hovy
+  - S. Yimam
+  - J. Ruppenhofer
+  - Thomas Kleinbauer
+  - M. Abadi
+  - Paul Barham
+  - Jian-Ming Chen
+  - Zhi-Feng Chen
+  - A. Davis
+  - J. Dean
+  - M. Devin
+  - S. Ghemawat
+  - Geoffrey Irving
+  - M. Isard
+  - J. Amy
+  - S. Cuddy
+  - V. Fiske
+  - Peter Kwan
+  - S. Glick
+  - Jacques Demoulin
+  - Michael Leyens
+  - Jean-Claude Bond
+  - Naomi Croizet
+  - Ed Ellemers
+  - Sleebos
+  - J. Devlin
+  - C. Dwork
+  - Moritz Hardt
+  - T. Pitassi
+  - Omer Reingold
+  - R. Zemel
+  - L. Joseph
+  - Fleiss
+  - Sahaj Garg
+  - Vincent Perot
+  - Nicole Limtiaco
+  - Ankur Taly
+  - Ed H. Chi
+  - Alex Beutel
+  - G. Anthony
+  - Mahzarin Greenwald
+  - Banaji
+  - E. Price
+  - Nati Srebro
+  - Atoosa Kasirzadeh
+  - A. Smart
+  - Xisen Jin
+  - Morteza Dehghani
+  - X. Ren
+  - M. Kusner
+  - Joshua R. Loftus
+  - Chris Russell
+  - Ricardo Silva
+  - David Lewis
+  - J. Pennington
+  - R. Socher
+  - Christopher D. Manning
+  - A. Radford
+  - Jeffrey Wu
+  - R. Child
+  - D. Luan
+  - D. Amodei
+  - I. Sutskever
+  - C. Robert
+  - Stalnaker
+  - Thomas Wolf
+  - Lysandre Debut
+  - Victor Sanh
+  - Julien Chaumond
+  - Clement Delangue
+  - Anthony Moi
+  - Pierric Cistac
+  - Tim Rault
+  - Rémi Louf
+  - Morgan Funtowicz
+  - Joe Davison
+  - Sam Shleifer
+  - Clara Patrick Von Platen
+  - Yacine Ma
+  - Julien Jernite
+  - Canwen Plu
+  - Teven Xu
+  - Sylvain Le Scao
+  - Mariama Gugger
+  - Quentin Drame
+  - Alexander Lhoest
+  - Rush
+  - B. Zhang
+  - Blake Lemoine
+  - Margaret Mitchell
+  - Amine Abdaoui
+  - J. Az
+  - S. Bringay
+  - P. Poncelet
+  - Francisca Adoma
+  - Acheampong
+  - Wen-Yu Chen
+  - Henry Nunoo-Mensah
+  - A. Agrawal
+  - Ai-Jun An
+  - Samar Alsaqqa
+  - H. Abdel-Nabi
+  - Arafat A. Awajan
+  year: 2021
+  type: workshop
+  doi: 10.18653/v1/2021.woah-1
+  url: https://www.semanticscholar.org/paper/8bf00dbe0a2b61f672490b56c3afe6478ea6380e
+  pdf: https://aclanthology.org/2021.woah-1.pdf
+  sources:
+  - semanticscholar
+  anthology: https://aclanthology.org/2021.woah-1/
+  doi_url: https://doi.org/10.18653/v1/2021.woah-1
 - title: 'SCoT: Sense Clustering over Time: a tool for the analysis of lexical change'
   authors:
   - Christian Haase
@@ -2019,8 +2597,8 @@
   venue: Proceedings of the Twelfth Language Resources and Evaluation Conference
   type: conference
   doi: 10.48550/arxiv.2003.02955
-  url: https://openalex.org/W4298174470
-  pdf: https://arxiv.org/pdf/2003.02955
+  url: https://openalex.org/W3009393748
+  pdf: http://arxiv.org/pdf/2003.02955
   sources:
   - openalex
   - semanticscholar
@@ -2054,12 +2632,15 @@
   year: 2020
   venue: Proceedings of the Fourteenth Workshop on Semantic Evaluation
   type: workshop
-  url: https://www.semanticscholar.org/paper/623fb92ad6a837e598b2c3c1a8412887df921fb6
+  doi: 10.48550/arxiv.2004.11493
+  url: https://www.semanticscholar.org/paper/932e62973cb4ed514078b7c58d9f5ba08ea3ea41
+  pdf: http://arxiv.org/pdf/2004.11493
   arxiv: '2004.11493'
   sources:
   - semanticscholar
   anthology: https://aclanthology.org/2020.semeval-1.213/
-- title: 'UHH-LT at SemEval-2020 Task 12: Fine-Tuning of Pre-Trained Transformer\n Networks for Offensive
+  doi_url: https://doi.org/10.48550/arxiv.2004.11493
+- title: 'UHH-LT at SemEval-2020 Task 12: Fine-Tuning of Pre-Trained Transformer Networks for Offensive
     Language Detection'
   authors:
   - Gregor Wiedemann
@@ -2116,7 +2697,519 @@
   pdf: /files/Yimametal_2019_lt4all.pdf
   sources:
   - manual
-- title: A Multilingual Information Extraction Pipeline for Investigative\n Journalism
+- title: 'Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics: System
+    Demonstrations'
+  authors:
+  - Sebastian Gehrmann
+  - H. Strobelt
+  - Alexander M. Rush
+  - Fábio Kepler
+  - Jonay Trénous
+  - Marcos Treviso
+  - Miguel Vera
+  - A. Martins
+  - Sungjin Lee
+  - Qi Zhu
+  - Ryuichi Takanobu
+  - Zheng Zhang
+  - Yao-Qin Zhang
+  - X. Li
+  - Jin-Chao Li
+  - Baolin Peng
+  - Xiu-Jun Li
+  - Min-Lie Huang
+  - Jianfeng Gao
+  - Texar Modularized
+  - Extensible Toolkit
+  - Text Generation
+  - Zhi-Ting Hu
+  - Hao-Ran Shi
+  - Bowen Tan
+  - Wen-Tao Wang
+  - Zichao Yang
+  - Tiancheng Zhao
+  - Jun-Xian He
+  - Lianhui Qin
+  - Di Wang
+  - Xue-Zhe Ma
+  - Zheng-Zhong Liu
+  - Xiao Liang
+  - Wanrong Zhu
+  - D. Sachan
+  - E. Xing
+  - M. Costa-jussà
+  - E. Alfonseca
+  - John Arévalo
+  - L. Besacier
+  - Eduardo Blanco
+  - Vittorio Castelli
+  - A. Chang
+  - Hai Leong Chieu
+  - Christos Christodoulopoulos
+  - S. Clark
+  - Vincent Claveau
+  - Bonaventura Coppola
+  - D. Croce
+  - Marina Danilevsky
+  - Daniël de Kok
+  - Jesse Dodge
+  - Doug Downey
+  - D. Galanis
+  - Marcos García
+  - Pawan Goyal
+  - Dilek Z. Hakkani-Tür
+  - Xian-Pei Han
+  - Ales Horak
+  - S. Ikbal
+  - Douwe Kiela
+  - Mamoru Komachi
+  - Valia Kordoni
+  - J. Krishnamurthy
+  - Carolin Lawrence
+  - J. Lee
+  - Alessandro Lenci
+  - Nikola Ljubešić
+  - Wei Lu
+  - Suraj Maharjan
+  - Wolfgang Benjamin
+  - M. Stella
+  - Markantonatou Pascual Martínez-Gómez
+  - I. Vladimir
+  - Meza Ruiz
+  - Makoto Miwa
+  - T. Moon
+  - Alessandro Moschitti
+  - Philippe Muller
+  - Preslav Nakov
+  - Borja Navarro-Colorado
+  - P. Nugues
+  - Constantin Orasan
+  - Yannick Parmentier
+  - Stelios Piperidis
+  - Maja Popovic
+  - Prokopis Prokopidis
+  - Alessandro Raganato
+  - German Rigau
+  - Satoshi Sekine
+  - Michel Simard
+  - Sunayana Sitaram
+  - Vivek Srikumar
+  - Irina Temnikova
+  - Juan-Manuel Torres-Moreno
+  - Andrea Varga
+  - Ivan Vulic
+  - Hua-Zheng Wang
+  - Rui Wang
+  - Qing Wu
+  - K. Xu
+  - T. Yano
+  - Hai-Ying Zhao
+  - Jun-Yuan Zhao
+  - Guang-You Zhou
+  - Mio Arai
+  - Tomonori Kodaira
+  - Jonathan K. Kummerfeld
+  - Sai R. Gouravajhala
+  - Joseph Peper
+  - Vignesh Athreya
+  - Chulaka Gunasekara
+  - Mennatallah El-Assady
+  - Wolfgang Jentner
+  - F. Sperrle
+  - Rita Sevastjanova
+  - Annette Hautli-Janisz
+  - Miriam Butt
+  - D. Keim
+  - D. Keim
+  - Mei Chen
+  - Shih-Ting Huang
+  - Hung-Ting Hsieh
+  - T. Kao
+  - Jason S. Chang
+  - A. Kilgarriff
+  - P. Rychlý
+  - Pavel Smř
+  - David Tugwell
+  - S. Matsubara
+  - Yoshihide Kato
+  - Seiji Egawa
+  - T. Mizumoto
+  - M. Komachi
+  - Masaaki Nagata
+  - Y. Matsumoto
+  - K. Nishina
+  - Bor Hodoek
+  - Yutaka Yagi
+  - Takeshi Abekawa
+  - Hiromi Oyama
+  - Yuji Mastumoto
+  - E. Rakhilina
+  - Анастасия Сергеевна Выренкова
+  - Elmira Mustakimova
+  - Toshikazu Tajiri
+  - D. Wible
+  - Nai-Lung Tsao
+  - Tzu-Hsi Yen
+  - Jian-Cheng Wu
+  - Jim Chang
+  - J. Boisson
+  - Rebecca S. Portnoff
+  - Sadia Afroz
+  - Greg Durrett
+  - Jonathan K. Kummerfeld
+  - T. Berg-Kirkpatrick
+  - Damon Mccoy
+  - К. Levchenko
+  - V. Paxson
+  - Younes Samih
+  - Wolfgang Maier
+  - L. Kallmeyer
+  - B. South
+  - Shu-Ying Shen
+  - J. Leng
+  - Tyler Forbush
+  - S. Duvall
+  - W. Chapman
+  - Pontus Stenetorp
+  - Sampo Pyysalo
+  - Goran Topi
+  - T. Ohta
+  - S. Ananiadou
+  - Jun'ichi Tsujii
+  - Amber Stubbs
+  - Antoine Widlcher
+  - Y. Mathet
+  - Jie Yang
+  - Yue Zhang
+  - Lin-Wei Li
+  - Xingxuan Li
+  - Iryna Seid Muhie Yimam
+  - Richard Gurevych
+  - Christian Eckart De Castilho
+  - Biemann
+  - M. Baroni
+  - G. Dinu
+  - Germán Kruszewski
+  - Yu-Bo Chen
+  - Li-Heng Xu
+  - Kang Liu
+  - D. Zeng
+  - Jun-Yuan Zhao
+  - G. Doddington
+  - A. Mitchell
+  - Mark A. Przybocki
+  - L. Ramshaw
+  - S. Strassel
+  - R. Weischedel
+  - Germán Ferrero
+  - Audi Primadhanty
+  - A. Quattoni
+  - Marjorie Freedman
+  - Elizabeth Boschee
+  - Ryan Gabbard
+  - Gary Kratkiewicz
+  - Nicolas Ward
+  - Ralph Weishedel
+  - Yi-Fan He
+  - R. Grishman
+  - Yun-Yao Li
+  - Laura Chiticariu
+  - Hua Yang
+  - Frederick Reiss
+  - Arnaldo Carreno-Fuentes
+  - Thilo Michael
+  - A. Akbik
+  - M. Mintz
+  - S. Bills
+  - R. Snow
+  - Dan Jurafsky
+  - Thien Huu Nguyen
+  - Kyunghyun Cho
+  - Liu Fu
+  - Hao-Ruo Peng
+  - Yang-Qiu Song
+  - Dan Roth
+  - D. Bahdanau
+  - Y. Bengio
+  - Anthony Bau
+  - Yonatan Belinkov
+  - Hassan Sajjad
+  - Nadir Durrani
+  - Fahim Dalvi
+  - James R. Glass
+  - J. Devlin
+  - M. Chang
+  - Kenton Lee
+  - K. Toutanova
+  - Jaesong Lee
+  - Joong-Hwi Shin
+  - Junseok Kim
+  - Shu-Sen Liu
+  - Tao Li
+  - Zhi-Ming Li
+  - Vivek Srikumar
+  - Peer-Timo Valerio Pascucci
+  - Bremer
+  - Alessandro Raganato
+  - J. Tiedemann
+  - Tim Rocktschel
+  - Edward Grefenstette
+  - K. Hermann
+  - T. Kociský
+  - P. Blunsom
+  - Alexander M. Rush
+  - S. Chopra
+  - J. Weston
+  - J. Vig
+  - Jieyu Zhao
+  - Tian-Lu Wang
+  - M. Yatskar
+  - Vicente Ordonez
+  - Kai-Wei Chang
+  - Jon Louis
+  - Bentley
+  - M. Charfuelan
+  - I. Steiner
+  - Li Dong
+  - Mirella Lapata
+  - Mark Johnson
+  - D. Povey
+  - Arnab Ghoshal
+  - Gilles Boulianne
+  - Yu-Shiuan Wang
+  - J. Berant
+  - P. Liang
+  - Luke Zettlemoyer
+  - Michael Collins
+  - Kalina Bontcheva
+  - H. Cunningham
+  - I. Roberts
+  - A. Roberts
+  - V. Tablan
+  - N. Aswani
+  - Genevieve M. Gorrell
+  - Richard Eckart de Castilho
+  - Va Mjdricza-Maydt
+  - Seid Muhie Yimam
+  - Silvana Hartmann
+  - Iryna Gurevych
+  - A. Frank
+  - Christian Biemann
+  - Wei Chen
+  - Will Styler
+  - A. Culotta
+  - A. Mccallum
+  - Stephan Druskat
+  - Lennart Bierkandt
+  - V. Gast
+  - Christoph Rzymski
+  - F. Zipser
+  - Guillaume Lample
+  - Miguel Ballesteros
+  - Sandeep Subramanian
+  - Kazuya Kawakami
+  - C. Dyer
+  - Bill Yuchen Lin
+  - Frank F. Xu
+  - Zhi-Yi Luo
+  - Ke-Fu Zhu
+  - Bill Yuchen
+  - Lin
+  - Wei Lu
+  - Li-Yuan Liu
+  - Jing-Bo Shang
+  - Xian-Gang Ren
+  - Huan Gui
+  - Jia-Jia Peng
+  - Jia-Wei Han
+  - D. Christopher
+  - M. Manning
+  - John Surdeanu
+  - J. Bauer
+  - Steven Finkel
+  - David Bethard
+  - Mc-Closky
+  - An Thanh Nguyen
+  - Byron Wallace
+  - Jessy Junyi
+  - An-Ran Li
+  - Matthew Nenkova
+  - Lease
+  - P. Ogren
+  - F. Rodrigues
+  - Francisco Pereira
+  - Bernardete Ribeiro
+  - Jia-Lu Liu
+  - Meng Jiang
+  - Clare R. Voss
+  - Yan-Yao Shen
+  - Hyokun Yun
+  - Zachary C. Lipton
+  - Yakov Kronrod
+  - Anima Anandkumar
+  - Aditya Siddhant
+  - Zachary C. Lipton
+  - X. Wang
+  - Yue Zhang
+  - Yue Zhang
+  - M. Zitnik
+  - C. Langlotz
+  - Yao-Sheng Yang
+  - Mei-Shan Zhang
+  - Wen-Liang Chen
+  - Wei Zhang
+  - Hao-Fen Wang
+  - M. Zhang
+  - Christian Eckart De Castilho
+  - Silver
+  - Jianfeng Gao
+  - Michel Galley
+  - Li-Hong Li
+  - Young-Bum Kim
+  - Sung-Jin Lee
+  - Karl Stratos
+  - Philipp
+  - Wen-Qiang Lei
+  - Xisen Jin
+  - Min-Yen Kan
+  - Zhao-Chun Ren
+  - X. He
+  - David Yin
+  - Milica Franc Ois Mairesse
+  - Filip Gasic
+  - Simon Jurcicek
+  - Blaise Keizer
+  - Kai Thomson
+  - Steve Yu
+  - Young
+  - Christopher D. Manning
+  - M. Surdeanu
+  - John Bauer
+  - J. Finkel
+  - Steven Bethard
+  - D. McClosky
+  - Jost Schatzmann
+  - Blaise Thomson
+  - Karl Weilhammer
+  - Hu-Gui Ye
+  - Steve Young
+  - I. Sutskever
+  - O. Vinyals
+  - Q. Le
+  - Stefan
+  - Tsung-Hsien Wen
+  - Milica Gasic
+  - N. Mrki
+  - Pei-Hao Su
+  - David Vandyke
+  - Jason D. Williams
+  - Antoine Raux
+  - Deepak Ramachandran
+  - A. Black
+  - Ronald Williams
+  - G. Evermann
+  - M. Gales
+  - Thomas Hain
+  - Dan Kershaw
+  - Xun-Ying Liu
+  - G. Moore
+  - J. Odell
+  - D. Ollason
+  - D. Povey
+  - Vicente Alabau
+  - Ragnar Bonk
+  - C. Buck
+  - M. Carl
+  - F. Casacuberta
+  - M. Garca-Martnez
+  - Jess Gonzlez-Rubio
+  - Philipp Koehn
+  - Luis A. Leiva
+  - B. Mesa-Lao
+  - Daniel Ortiz-Martnez
+  - Hervé Saint-Amand
+  - Germn Sanchis-Trilles
+  - Chara Tsoukala
+  - Ana Guerberof
+  - Arenas
+  - Robert Dale
+  - Miguel Domingo
+  - Lvaro Peris
+  - Alexandre Helle
+  - Amando Estela
+  - Laurent Bi
+  - M. Herranz
+  - Marcello Federico
+  - N. Bertoldi
+  - M. Cettolo
+  - Matteo Negri
+  - M. Turchi
+  - M. Trombetti
+  - A. Cattelan
+  - A. Fariña
+  - D. Lupinetti
+  - A. Martines
+  - A. Massidda
+  - H. Schwenk
+  - L. Barrault
+  - Frédéric Blain
+  - Ulrich Germann
+  - Ke Hu
+  - Patrick Cadwell
+  - G. Klein
+  - Yoon Kim
+  - Y. Deng
+  - Jean Senellart
+  - Rebecca Knowles
+  - S. Sri
+  - Ram Kothur
+  - M. Burtsev
+  - A. Seliverstov
+  - R. Airapetyan
+  - M. Arkhipov
+  - D. Baymurzina
+  - N. Bushkov
+  - O. Gureenkova
+  - T. Khakhulin
+  - Yuri Kuratov
+  - D. Kuznetsov
+  - A. Litinsky
+  - V. Logacheva
+  - A. Lymar
+  - Valentin Malykh
+  - M. Petrov
+  - V. Polulyakh
+  - Leonid Pugachev
+  - A. Sorokin
+  - Мария Александровна Вихрева
+  - M. Zaynutdinov
+  - James Martin
+  - P. Lison
+  - C. Kennington
+  - Samuel Louvan
+  - B. Magnini
+  - Grgoire Mesnil
+  - Y. Dauphin
+  - K. Yao
+  - Li Deng
+  - Dilek Z. Hakkani-Tür
+  - Xiao-Dong He
+  - Larry Heck
+  - Gokhan Tur
+  - Dong Yu
+  - Stefan Ultes
+  - L. Rojas-Barahona
+  - Dongho Kim
+  year: 2019
+  type: conference
+  doi: 10.18653/v1/p19-3
+  url: https://www.semanticscholar.org/paper/7643d41d9937d61d04219c7066a7e34c2170782b
+  pdf: https://www.aclweb.org/anthology/P19-3.pdf
+  sources:
+  - semanticscholar
+  anthology: https://aclanthology.org/P19-3/
+  doi_url: https://doi.org/10.18653/v1/p19-3
+- title: A Multilingual Information Extraction Pipeline for Investigative Journalism
   authors:
   - Gregor Wiedemann
   - Seid Muhie Yimam
@@ -2156,7 +3249,7 @@
   arxiv: '1804.09132'
   anthology: https://aclanthology.org/W18-0507/
   doi_url: https://doi.org/10.18653/v1/w18-0507
-- title: Demonstrating PAR4SEM - A Semantic Writing Aid with Adaptive\n Paraphrasing
+- title: Demonstrating Par4Sem - A Semantic Writing Aid with Adaptive Paraphrasing
   authors:
   - Seid Muhie Yimam
   - Chris Biemann
@@ -2173,7 +3266,7 @@
   arxiv: '1808.06853'
   anthology: https://aclanthology.org/D18-2009/
   doi_url: https://doi.org/10.18653/v1/d18-2009
-- title: New/s/leak 2.0 - Multilingual Information Extraction and Visualization\n for Investigative Journalism
+- title: New/s/leak 2.0 – Multilingual Information Extraction and Visualization for Investigative Journalism
   authors:
   - Gregor Wiedemann
   - Seid Muhie Yimam
@@ -2319,7 +3412,7 @@
   - Richard Eckart de Castilho
   - Éva Mújdricza-Maydt
   - Seid Muhie Yimam
-  - Silvana Pinto Hartmann
+  - Silvana Hartmann
   - Iryna Gurevych
   - Anette Frank
   - Chris Biemann
@@ -2328,16 +3421,18 @@
     (LT4DH)
   type: workshop
   url: https://openalex.org/W2775590885
+  pdf: https://aclweb.org/anthology/W16-4011.pdf
   sources:
   - openalex
   - semanticscholar
   anthology: https://aclanthology.org/W16-4011/
-- title: An adaptive annotation approach for biomedical entity and relation recognition. Brain Informatics
+- title: An adaptive annotation approach for biomedical entity and relation recognition
   authors:
   - Seid Muhie Yimam
   - Chris Biemann
   - Ljiljana Trtica Majnarić
   - Šefket Šabanović
+  - Andreas Holzinger
   year: 2016
   venue: Brain Informatics
   type: journal
@@ -2433,6 +3528,7 @@
   type: journal
   doi: 10.1007/978-3-319-23344-4_34
   url: https://openalex.org/W1255693054
+  pdf: http://openlib.tugraz.at/5d66fcd8cd513
   sources:
   - openalex
   - semanticscholar
