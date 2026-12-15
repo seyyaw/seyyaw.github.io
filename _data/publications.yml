@@ -115,76 +115,105 @@
   url: https://www.semanticscholar.org/paper/073af61b7730a6580abf67779b1f2078d1c5e053
   sources:
   - semanticscholar
-- title: 'CommonLID: Re-evaluating State-of-the-Art Language Identification Performance on Web Dana'
+- title: 'CommonLID: Re-evaluating State-of-the-Art Language Identification Performance on Web Data'
   authors:
-  - Association for Computational Linguistics 2026
+  - Pedro Ortiz Suarez
+  - Laurie Burchell
+  - Catherine Arnett
+  - Rafael Mosquera
+  - Sara Hincapié Monsalve
+  - Thom Vaughan
+  - Damian Stewart
+  - Malte Ostendorff
   - Idris Abdulmumin
+  - Vukosi Marivate
+  - Shamsuddeen Hassan Muhammad
+  - Atnafu Lambebo Tonja
+  - Hend Al-Khalifa
+  - Nadia Ghezaiel Hammouda
+  - Verrah Akinyi Otiende
+  - Tack Hwa Wong
+  - Jakhongir Saydaliev
+  - Melika Nobakhtian
+  - Muhammad Ravi Shulthan Habibi
+  - Chalamalasetti Kranti
+  - Carol Muchemi
+  - Khang Nguyen
+  - Faisal Muhammad Adam
+  - Luis Frentzen Salim
+  - Reem Alqifari
+  - Cynthia Jayne Amol
+  - Joseph Marvin Imperial
+  - Ilker Kesen
+  - Ahmad Mustafid
+  - Pavel Stepachev
+  - Leshem Choshen
+  - David Anugraha
+  - Hamada Nayel
+  - Seid Muhie Yimam
+  - Vallerie Alexandra Putra
+  - My Chiffon Nguyen
+  - Azmine Toushik Wasi
+  - Gouthami Vadithya
+  - Rob van der Goot
+  - Lanwenn ar C'horr
+  - Karan Dua
+  - Andrew Yates
+  - Mithil Bangera
+  - Yeshil Bangera
+  - Hitesh Laxmichand Patel
+  - Shu Okabe
+  - Fenal Ashokbhai Ilasariya
+  - Dmitry Gaynullin
+  - Genta Indra Winata
+  - Yiyuan Li
+  - Juan Pablo Martínez
+  - Amit Agarwal
+  - Ikhlasul Akmal Hanif
   - Raia Abu Ahmad
   - Esther Adenuga
-  - Amit Agarwal
-  - Amit Agarwal
-  - Cristina Aggazzotti
-  - Jesujoba Oluwadara Alabi
-  - Hend Suliman Al-Khalifa
-  - Reem Fahad Alqifari
-  - Nicholas Andrews
-  - Michael Anugraha
-  - David Anugraha
-  - Catherine Arnett
-  - Yeshil Bangera
-  - Mithil Bangera
-  - Weerayut Buaphet
-  - Laurie Burchell
-  - Kranti Chalamalasetti
-  - Leshem Choshen
-  - Thibault Clérice
-  - Rasul Dent
-  - Konstantin Dobler
-  - Karan Dua
-  - Dmitry Gaynullin
-  - Tommaso Green
-  - Nuhu Ibrahim
-  - Joseph Marvin Imperial
-  - Genta Indra Winata
-  - Amr Keleg
-  - Kun Kerdthaisong
-  - İlker Kesen
-  - Jun Kevin
-  - Yiyuan Li
-  - Sarah K. K. Luger
-  - Vukosi N. Marivate
-  - Rafael Mosquera
-  - Shamsuddeen Muhammad
-  - Faisal Muhammad Adam
-  - Kenton Murray
-  - Ahmad Mustafid
-  - Hamada Nayel
-  - Khang Nguyen
-  - Shu Okabe
-  - Pedro Ortiz Suarez
-  - Malte Ostendorff
-  - Srikant Panda
-  - Hitesh Laxmichand Patel
-  - Vallerie putra
-  - Muhammad Ravi Shulthan Habibi
-  - Mattes Ruckdeschel
-  - Daniel Ruffinelli
-  - Benoît Sagot
-  - Jakhongir Saydaliev
-  - Pavel Stepachev
-  - Damian Stewart
-  - Sotaro Takeshita
   - Filbert Aurelian Tjiaranata
-  - Atnafu Lambebo Tonja
-  - Yassine Toughrai
+  - Weerayut Buaphet
+  - Michael Anugraha
   - Sowmya Vajjala
-  - Rob van der Goot
-  - Azmine Toushik Wasi
-  - Tack Wong
-  - Andrew Yates
-  - Seid Muhie Yimam
-  - Mike Zhang
+  - Benjamin L Rice
+  - Azril Hafizi Amirudin
+  - Jesujoba Oluwadara Alabi
+  - Srikant Panda
+  - Yassine Toughrai
+  - Bruhan Kyomuhendo
+  - Daniel Ruffinelli
+  - Akshata
+  - Manuel Goulão
   - Ej Zhou
+  - Ingrid Gabriela Franco Ramirez
+  - Cristina Aggazzotti
+  - Konstantin Dobler
+  - Jun Kevin
+  - Quentin Pagès
+  - Nicholas Andrews
+  - Nuhu Ibrahim
+  - Mattes Ruckdeschel
+  - Amr Keleg
+  - Mike Zhang
+  - Casper Rufaro Muziri
+  - Saron Samuel
+  - Sotaro Takeshita
+  - Kun Kerdthaisong
+  - Luca Foppiano
+  - Rasul Dent
+  - Tommaso Green
+  - Ahmad Mustapha Wali
+  - Kamohelo Makaaka
+  - Vicky Feliren
+  - Inshirah Idris
+  - Hande Celikkanat
+  - Abdulhamid Abubakar
+  - Jean Maillard
+  - Benoît Sagot
+  - Thibault Clérice
+  - Kenton Murray
+  - Sarah K. K. Luger
   year: 2026
   venue: 'Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume
     1: Long Papers)'
@@ -257,7 +286,7 @@
   doi_url: https://doi.org/10.63317/4a4fd8aj2q2a
 - title: Explainable Emotion and Mental Health Reasoning in Large Language Models Using Theories of Emotion
   authors:
-  - Tadesse Destaw Bela
+  - Tadesse Destaw Belay
   - Iqra Ameer
   - Helena Gomez Adorno
   - Alexander F. Gelbukh
@@ -329,6 +358,7 @@
   type: preprint
   doi: 10.5281/zenodo.18860258
   url: https://openalex.org/W7133535397
+  pdf: https://zenodo.org/records/18860259/files/deRSE26-Equitable_Access_MCH.pdf
   sources:
   - openalex
   doi_url: https://doi.org/10.5281/zenodo.18860258
@@ -385,13 +415,48 @@
   - semanticscholar
 - title: 'POLAR: A Benchmark for Multilingual, Multicultural, and Multi-Event Online Polarization'
   authors:
-  - Association for Computational Linguistics 2026
-  - Robert Geislinger
-  - Sara Kohail
-  - Many More
   - Usman Naseem
+  - Robert Geislinger
   - Juan Ren
-  - Rudy Garrido Veliz
+  - Sarah Kohail
+  - Rudy Alexandro Garrido Veliz
+  - P Sam Sahil
+  - Yiran Zhang
+  - Idris Abdulmumin
+  - Marco Antonio Stranisci
+  - Özge Alacam
+  - Cengiz Acarturk
+  - Aisha Jabr
+  - Saba Anwar
+  - Abinew Ali Ayele
+  - Simona Frenda
+  - Alessandra Teresa Cignarella
+  - Elena Tutubalina
+  - Oleg Rogov
+  - Aung Kyaw Htet
+  - Xintong Wang
+  - Surendrabikram Thapa
+  - Kritesh Rauniyar
+  - Tanmoy Chakraborty
+  - MD Arfeen Zeeshan
+  - Dheeraj Kodati
+  - Satya Keerthi
+  - Sahar Moradizeyveh
+  - Firoj Alam
+  - Md Arid Hasan
+  - Syed Ishtiaque Ahmed
+  - Ye Kyaw Thu
+  - Shantipriya Parida
+  - Ihsan Ayyub Qazi
+  - Lilian Diana Awuor Wanzare
+  - Nelson Odhiambo Onyango
+  - Clemencia Siro
+  - Jane Wanjiru Kimani
+  - Ibrahim Said Ahmad
+  - Adem Chanie Ali
+  - Martin Semmann
+  - Chris Biemann
+  - Shamsuddeen Hassan Muhammad
   - Seid Muhie Yimam
   year: 2026
   venue: 'Findings of the Association for Computational Linguistics: ACL 2026'
@@ -573,7 +638,7 @@
   - Henok Biadglign Ademtew
   - Idris Abdulmumin
   - Sukairaj Hafiz Imam
-  - A. Chilala
+  - Abubakar Chilala
   - Godfred Agyapong
   - C. Mbonu
   - B. Ovu
@@ -592,7 +657,7 @@
   - Sileshi Bogale Haile
   - Tewodros Achamaleh Bizuneh
   - T. O. Abiola
-  - K. Yassin
+  - Kedir Yassin
   - Hussen
   - Ibrahim Saïd
   - 18 Ahmad
@@ -608,15 +673,14 @@
   sources:
   - semanticscholar
 - title: 'A Case Against Implicit Standards: Homophone Normalization in Machine Translation for Languages
-    that use the Ge’ez Script.'
+    that use the Ge’ez Script'
   authors:
-  - Association for Computational Linguistics 2025
-  - Abadi, Negasi
-  - Ademtew, Henok
-  - Tadesse Destaw Belay
-  - Mitiku Alemayehu, Hizkiel
   - Hellina Hailu Nigatu
-  - Tonja, Atnafu
+  - Atnafu Lambebo Tonja
+  - Henok Biadglign Ademtew
+  - Hizkiel Mitiku Alemayehu
+  - Negasi Haile Abadi
+  - Tadesse Destaw Belay
   - Seid Muhie Yimam
   year: 2025
   venue: Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing
@@ -687,14 +751,13 @@
   doi_url: https://doi.org/10.18653/v1/2025.naacl-long.92
 - title: 'AfroXLMR-Social: Adapting Pre-trained Language Models for African Languages Social Media Text'
   authors:
-  - Association for Computational Linguistics 2025
-  - Idris Abdulmumin
-  - David Ifeoluwa Adelani
-  - Ahmad, Ibrahim Said
-  - Abinew Ali Ayele
+  - Tadesse Destaw Belay
   - Israel Abebe Azime
-  - Belay, Tadesse Destaw
-  - Muhammad, Shamsuddeen Hassan
+  - Ibrahim Said Ahmad
+  - David Ifeoluwa Adelani
+  - Idris Abdulmumin
+  - Abinew Ali Ayele
+  - Shamsuddeen Hassan Muhammad
   - Seid Muhie Yimam
   year: 2025
   venue: 'Findings of the Association for Computational Linguistics: EMNLP 2025'
@@ -1137,6 +1200,7 @@
   type: conference
   doi: 10.52202/079017-2483
   url: https://openalex.org/W4415797205
+  pdf: https://arxiv.org/pdf/2406.09948
   sources:
   - openalex
   - semanticscholar
@@ -1436,10 +1500,10 @@
   authors:
   - Nedjma Djouhra Ousidhoum
   - Shamsuddeen Hassan Muhammad
-  - Abdalla, Mohamed
+  - Mohamed Abdalla
   - Idris Abdulmumin
   - Ibrahim Said Ahmad
-  - Ahuja, Sanchit
+  - Sanchit Ahuja
   - Alham Fikri Aji
   - Vladimir Araujo
   - Meriem Beloucif
@@ -1502,14 +1566,15 @@
   year: 2024
   venue: 'Findings of the Association for Computational Linguistics: ACL 2024'
   type: conference
-  doi: 10.48550/arxiv.2402.08638
+  doi: 10.18653/v1/2024.findings-acl.147
   url: https://openalex.org/W4391835319
-  pdf: https://arxiv.org/pdf/2402.08638
+  pdf: https://aclanthology.org/2024.findings-acl.147.pdf
   sources:
   - openalex
   - semanticscholar
   arxiv: '2402.08638'
-  doi_url: https://doi.org/10.48550/arxiv.2402.08638
+  anthology: https://aclanthology.org/2024.findings-acl.147/
+  doi_url: https://doi.org/10.18653/v1/2024.findings-acl.147
 - title: Sentiment and Hate Speech Datasets for More Than 14 African Languages
   authors:
   - Seid Muhie Yimam
@@ -1890,7 +1955,7 @@
   authors:
   - Niklas von Boguszewski
   - Sana Moin
-  - Bhowmick, Anirban
+  - Anirban Bhowmick
   - Seid Muhie Yimam
   - Chris Biemann
   year: 2021
@@ -2015,517 +2080,6 @@
   - semanticscholar
   arxiv: '2103.11811'
   doi_url: https://doi.org/10.1162/tacl_a_00416
-- title: Proceedings of the 5th Workshop on Online Abuse and Harms (WOAH 2021)
-  authors:
-  - A. Bertie
-  - Lambert Douwe
-  - Aida Mostafazadeh Davani
-  - Douwe Kiela
-  - Mathias Lambert
-  - Bertie Vidgen
-  - Sarfaraz Syed
-  - Akhtar
-  - M. Alfano
-  - A. Caines
-  - A. Culotta
-  - Thomas Davidson
-  - Lucas Dixon
-  - Paula Fortuna
-  - Marco Guerini
-  - Alex Harris
-  - Christopher Homan
-  - Nishant Kambhatla
-  - Simon Fraser
-  - Brendan Kennedy
-  - Ralf Krestel
-  - Debora Nozza
-  - V. Patti
-  - Michal Ptaszynski
-  - B. Ross
-  - Laila Sprejer
-  - Tristan Thrush
-  - Sara Tonelli
-  - Avijit Vajpayee
-  - J. Van Hoboken
-  - Jing Xu
-  - Seung-Min Yoon
-  - Henry Weld
-  - Guang-Hao Huang
-  - Je-Ru Lee
-  - Tong Zhang
-  - Kun-Ze Wang
-  - Xin Guo
-  - Si-Qu Long
-  - Josiah Poon
-  - Caren Soyeon
-  - Han
-  - Milo Z. Trujillo
-  - Samuel Rosenblatt
-  - Guillermo De
-  - Anda Juregui
-  - E. Moog
-  - Pauline Samson
-  - L. Hbert-Dufresne
-  - Allison M. Roth
-  - A. Shvets
-  - Juan Soler
-  - Leo Wanner
-  - Thales Bertaglia
-  - Andreea Grigoriu
-  - M. Dumontier
-  - G. van Dijck
-  - Lambert Mathias
-  - Shao-Liang Nie
-  - Vinodkumar Prabhakaran
-  - Zeerak Waseem
-  - Piush Aggarwal
-  - M. Liman
-  - Darina Gold
-  - Torsten Racist
-  - Haris Bin
-  - I. Castro
-  - G. Tyson
-  - Vasiliki Kougia
-  - J. Pavlopoulos
-  - Sumer Singh
-  - Shen Li
-  - Ashish Vaswani
-  - Noam Shazeer
-  - N. Parmar
-  - J. Uszkoreit
-  - L. Jones
-  - A. Gomez
-  - Yi-Ming Yang
-  - J. Carbonell
-  - R. Salakhutdinov
-  - Q. Lê
-  - Xlnet
-  - Marcos Zampieri
-  - S. Malmasi
-  - Preslav Nakov
-  - Sara Rosenthal
-  - Noura Farra
-  - Ritesh Kumar
-  - Rong-Hang Zhu
-  - Xiao Jiang
-  - Jiasen Lu
-  - I. Abu
-  - Farha
-  - Walid Magdy
-  - Cristina Valerio Basile
-  - Elisabetta Bosco
-  - Debora Fersini
-  - Viviana Nozza
-  - F. Patti
-  - Manuel Rangel
-  - Paolo Pardo
-  - M. Rosso
-  - Sanguinetti
-  - M. Alvi
-  - A. Zisserman
-  - C. Nellker
-  - Betty van Aken
-  - J. Risch
-  - Alexander Lser
-  - Abdullah Awaysheh
-  - Jeffrey Wilcke
-  - Loren Franc Ois Elvinger
-  - Weiguo Rees
-  - Kurt Fan
-  - Zimmerman
-  - Gagan Bansal
-  - Besmira Nushi
-  - Ece Kamar
-  - E. Horvitz
-  - Daniel S. Weld
-  - Yue-Tong Bao
-  - Shi-Yu Chang
-  - R. Barzilay
-  - P. Bartlett
-  - M. Wegkamp
-  - Justin Cheng
-  - Michael S. Bernstein
-  - Cristian Danescu-Niculescu-Mizil
-  - J. Leskovec
-  - Corinna Cortes
-  - Giulia DeSalvo
-  - C. Gentile
-  - M. Mohri
-  - S. Yang
-  - Jesse Davis
-  - M. Goadrich
-  - J. Devlin
-  - Min Chang
-  - Ke-On Y. Lee
-  - K. Toutanova
-  - K. Dinakar
-  - R. Reichart
-  - H. Lieberman
-  - J. Li
-  - Jeffrey S. Sorensen
-  - Nithum Thain
-  - Lucy Vasserman
-  - Michael W. Dusenberry
-  - D. Tran
-  - EdwardK.K. Choi
-  - Jonas Kemp
-  - J. Nixon
-  - Ghassen Jerfel
-  - K. Heller
-  - An-Hu Dai
-  - Bassey Etim
-  - Yarin Gal
-  - Zoubin Ghahramani
-  - Chuan-Zhu Guo
-  - Geoff Pleiss
-  - Yu Sun
-  - Kilian Q. Weinberger
-  - Dan Hendrycks
-  - Kevin Gimpel
-  - Andrew Jesson
-  - S. Mindermann
-  - Uri Shalit
-  - Rabeeh Mahabadi
-  - Yonatan Belinkov
-  - James Henderson
-  - Benjamin Kompa
-  - Jasper Snoek
-  - A. Beam
-  - R. Krishnan
-  - Omesh Tickoo
-  - Alexander Balaji Lakshminarayanan
-  - Charles Pritzel
-  - Blundell
-  - Tsung-Yi Lin
-  - Priyansh Goyal
-  - Ross B. Girshick
-  - K. He
-  - Piotr Dollár
-  - J. Liu
-  - Zi-Xiu Lin
-  - Shreyas Padhy
-  - T. Weiss
-  - Balaji Lakshminarayanan
-  - J. Paisley
-  - M. Kioumourtzoglou
-  - Brent A. Coull
-  - Diego Moll
-  - Ben Hutchinson
-  - Jishnu Mukhoti
-  - Viveka Kulharia
-  - Amartya Sanyal
-  - Stuart Golodetz
-  - P. Torr
-  - P. Dokania
-  - Gregory Mahdi Pakdaman Naeini
-  - M. Cooper
-  - Hauskrecht
-  - J. Nam
-  - Hyuntak Cha
-  - Sun-Hee Ahn
-  - Jae-Seung Lee
-  - Jin-Woo Shin
-  - Yaniv Ovadia
-  - Emily Fertig
-  - Jie Ren
-  - Zachary Nado
-  - D. Sculley
-  - S. Nowozin
-  - Joshua V. Dillon
-  - Nafise Prasetya Ajie Utama
-  - Iryna Sadat Moosavi
-  - Gurevych
-  - Zhao Wang
-  - Ellery Wulczyn
-  - Yadollah Yaghoobzadeh
-  - Soroush Mehri
-  - Rémi Tachet Des Combes
-  - T. Hazen
-  - A. Sordoni
-  - Z. Yin
-  - Lian Xue
-  - Brian Hong
-  - A. Davison
-  - Lynne Kontostathis
-  - Edwards
-  - Xu-Hui Zhou
-  - Maarten Sap
-  - S. Swayamdipta
-  - Yein Choi
-  - Noah Smith
-  - Arup Baruah
-  - K. Das
-  - F. Barbhuiya
-  - K. Dey
-  - S. Bharti
-  - Korra Sathya Babu
-  - Sanjay Kumar
-  - Jena
-  - P. Burnap
-  - Matthew L. Williams
-  - Chetan Dalal
-  - Shivyansh Tandon
-  - A. Mukerjee
-  - Dana Warmsley
-  - M. Macy
-  - Ingmar Weber
-  - Bjrn Gambck
-  - U. Kumar
-  - Sikdar
-  - N. Gitari
-  - Zu-Ping Zhang
-  - Damien Hanyurwimfura
-  - Jun-Rong Long
-  - Atul Kr. Ojha
-  - Ping Liu
-  - Wen Li
-  - Li-Ze Zou
-  - Mary Mchugh
-  - Michele Corazza
-  - Stefano Menini
-  - A. Pinar
-  - R. Sprugnoli
-  - Elena Cabrio
-  - S. Villata
-  - J. Padilla
-  - Montani
-  - Marzieh Mozafari
-  - Reza Farahbakhsh
-  - N. Crespi
-  - Anna Schmidt
-  - Michael Wiegand
-  - Julian Schneider
-  - Roland Roller
-  - Peter Bourgonje
-  - Stefanie Hegele
-  - Georg Rehm
-  - Hajung Sohn
-  - Hyunju Lee
-  - Gregor Wiedemann
-  - Eugen Ruppert
-  - Raghav Jindal
-  - Chris Biemann
-  - Elisa Bassignana
-  - Valerio Basile
-  - M. Dadvar
-  - D. Trieschnigg
-  - R. Ordelman
-  - F. de
-  - Jong
-  - S. Nunes
-  - Antigoni-Maria Founta
-  - Constantinos Djouvas
-  - Despoina Chatzakou
-  - Ilias Leontiadis
-  - Jeremy Blackburn
-  - G. Stringhini
-  - A. Vakali
-  - M. Sirivianos
-  - N. Kourtellis
-  - Bahareh Radfar
-  - K. Shivaram
-  - L. Silva
-  - Mainack Mondal
-  - Denzil Correa
-  - Fabrcio Benevenuto
-  - R. Yla
-  - James Tausczik
-  - Pennebaker
-  - Stphan Tulkens
-  - Lisa Hilte
-  - E. Lodewyckx
-  - B. Verhoeven
-  - Walter Daelemans
-  - Leon Derczynski
-  - S. Baccianella
-  - Andrea Esuli
-  - F. Sebastiani
-  - M. Emily
-  - Batya Bender
-  - Friedman
-  - Emily M. Bender
-  - T. Gebru
-  - Angelina McMillan-Major
-  - Shmargaret Shmitchell
-  - Tommaso Caselli
-  - Jelena Mitrovi
-  - Inga Kartoziya
-  - M. Granitzer
-  - Michele Corazza
-  - Elena Cabrio
-  - S. Villata
-  - E. Fersini
-  - Paolo Rosso
-  - J. Golbeck
-  - Z. Ashktorab
-  - Rashad O. Banjo
-  - Alexandra Berlinger
-  - Siddharth Bhagwan
-  - Cody L. Buntain
-  - Paul Cheakalos
-  - Alicia A. Geller
-  - Quint Gergory
-  - R. Gnanasekaran
-  - Claudia Volpetti
-  - Eirini Ntoutsi
-  - Pavlos Fafalios
-  - U. Gadiraju
-  - Vasileios Iosifidis
-  - W. Nejdl
-  - M. Vidal
-  - S. Ruggieri
-  - F. Turini
-  - Symeon Papadopoulos
-  - Emmanouil Krasanakis
-  - I. Kompatsiaris
-  - K. Kinder-kurlanda
-  - Claudia Wagner
-  - F. Karimi
-  - M. Fernández
-  - Harith Alani
-  - B. Berendt
-  - Tina Kruegel
-  - C. Heinze
-  - Klaus Broelemann
-  - Gjergji Kasneci
-  - T. Tiropanis
-  - Steffen Staab
-  - M. Peters
-  - Mark Neumann
-  - M. Iyyer
-  - Matthew Gardner
-  - Christopher Clark
-  - Luke S. Zettlemoyer
-  - M. Túlio
-  - Ribeiro
-  - Carlos Guestrin
-  - Sameer Singh
-  - Marco Tulio Ribeiro
-  - Tong-Shuang Wu
-  - Anna Rogers
-  - Shashwath Hosur Ananthakrishna
-  - Anna Rumshisky
-  - Dallas Card
-  - Saadia Gabriel
-  - Liang Qin
-  - Dan Jurafsky
-  - Y. Tsvetkov
-  - Manaal Faruqui
-  - C. Dyer
-  - Illia Kaiser
-  - Polosukhin
-  - Dirk Hovy
-  - S. Yimam
-  - J. Ruppenhofer
-  - Thomas Kleinbauer
-  - M. Abadi
-  - Paul Barham
-  - Jian-Ming Chen
-  - Zhi-Feng Chen
-  - A. Davis
-  - J. Dean
-  - M. Devin
-  - S. Ghemawat
-  - Geoffrey Irving
-  - M. Isard
-  - J. Amy
-  - S. Cuddy
-  - V. Fiske
-  - Peter Kwan
-  - S. Glick
-  - Jacques Demoulin
-  - Michael Leyens
-  - Jean-Claude Bond
-  - Naomi Croizet
-  - Ed Ellemers
-  - Sleebos
-  - J. Devlin
-  - C. Dwork
-  - Moritz Hardt
-  - T. Pitassi
-  - Omer Reingold
-  - R. Zemel
-  - L. Joseph
-  - Fleiss
-  - Sahaj Garg
-  - Vincent Perot
-  - Nicole Limtiaco
-  - Ankur Taly
-  - Ed H. Chi
-  - Alex Beutel
-  - G. Anthony
-  - Mahzarin Greenwald
-  - Banaji
-  - E. Price
-  - Nati Srebro
-  - Atoosa Kasirzadeh
-  - A. Smart
-  - Xisen Jin
-  - Morteza Dehghani
-  - X. Ren
-  - M. Kusner
-  - Joshua R. Loftus
-  - Chris Russell
-  - Ricardo Silva
-  - David Lewis
-  - J. Pennington
-  - R. Socher
-  - Christopher D. Manning
-  - A. Radford
-  - Jeffrey Wu
-  - R. Child
-  - D. Luan
-  - D. Amodei
-  - I. Sutskever
-  - C. Robert
-  - Stalnaker
-  - Thomas Wolf
-  - Lysandre Debut
-  - Victor Sanh
-  - Julien Chaumond
-  - Clement Delangue
-  - Anthony Moi
-  - Pierric Cistac
-  - Tim Rault
-  - Rémi Louf
-  - Morgan Funtowicz
-  - Joe Davison
-  - Sam Shleifer
-  - Clara Patrick Von Platen
-  - Yacine Ma
-  - Julien Jernite
-  - Canwen Plu
-  - Teven Xu
-  - Sylvain Le Scao
-  - Mariama Gugger
-  - Quentin Drame
-  - Alexander Lhoest
-  - Rush
-  - B. Zhang
-  - Blake Lemoine
-  - Margaret Mitchell
-  - Amine Abdaoui
-  - J. Az
-  - S. Bringay
-  - P. Poncelet
-  - Francisca Adoma
-  - Acheampong
-  - Wen-Yu Chen
-  - Henry Nunoo-Mensah
-  - A. Agrawal
-  - Ai-Jun An
-  - Samar Alsaqqa
-  - H. Abdel-Nabi
-  - Arafat A. Awajan
-  year: 2021
-  type: workshop
-  doi: 10.18653/v1/2021.woah-1
-  url: https://www.semanticscholar.org/paper/8bf00dbe0a2b61f672490b56c3afe6478ea6380e
-  pdf: https://aclanthology.org/2021.woah-1.pdf
-  sources:
-  - semanticscholar
-  anthology: https://aclanthology.org/2021.woah-1/
-  doi_url: https://doi.org/10.18653/v1/2021.woah-1
 - title: 'SCoT: Sense Clustering over Time: a tool for the analysis of lexical change'
   authors:
   - Christian Haase
@@ -2697,518 +2251,6 @@
   pdf: /files/Yimametal_2019_lt4all.pdf
   sources:
   - manual
-- title: 'Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics: System
-    Demonstrations'
-  authors:
-  - Sebastian Gehrmann
-  - H. Strobelt
-  - Alexander M. Rush
-  - Fábio Kepler
-  - Jonay Trénous
-  - Marcos Treviso
-  - Miguel Vera
-  - A. Martins
-  - Sungjin Lee
-  - Qi Zhu
-  - Ryuichi Takanobu
-  - Zheng Zhang
-  - Yao-Qin Zhang
-  - X. Li
-  - Jin-Chao Li
-  - Baolin Peng
-  - Xiu-Jun Li
-  - Min-Lie Huang
-  - Jianfeng Gao
-  - Texar Modularized
-  - Extensible Toolkit
-  - Text Generation
-  - Zhi-Ting Hu
-  - Hao-Ran Shi
-  - Bowen Tan
-  - Wen-Tao Wang
-  - Zichao Yang
-  - Tiancheng Zhao
-  - Jun-Xian He
-  - Lianhui Qin
-  - Di Wang
-  - Xue-Zhe Ma
-  - Zheng-Zhong Liu
-  - Xiao Liang
-  - Wanrong Zhu
-  - D. Sachan
-  - E. Xing
-  - M. Costa-jussà
-  - E. Alfonseca
-  - John Arévalo
-  - L. Besacier
-  - Eduardo Blanco
-  - Vittorio Castelli
-  - A. Chang
-  - Hai Leong Chieu
-  - Christos Christodoulopoulos
-  - S. Clark
-  - Vincent Claveau
-  - Bonaventura Coppola
-  - D. Croce
-  - Marina Danilevsky
-  - Daniël de Kok
-  - Jesse Dodge
-  - Doug Downey
-  - D. Galanis
-  - Marcos García
-  - Pawan Goyal
-  - Dilek Z. Hakkani-Tür
-  - Xian-Pei Han
-  - Ales Horak
-  - S. Ikbal
-  - Douwe Kiela
-  - Mamoru Komachi
-  - Valia Kordoni
-  - J. Krishnamurthy
-  - Carolin Lawrence
-  - J. Lee
-  - Alessandro Lenci
-  - Nikola Ljubešić
-  - Wei Lu
-  - Suraj Maharjan
-  - Wolfgang Benjamin
-  - M. Stella
-  - Markantonatou Pascual Martínez-Gómez
-  - I. Vladimir
-  - Meza Ruiz
-  - Makoto Miwa
-  - T. Moon
-  - Alessandro Moschitti
-  - Philippe Muller
-  - Preslav Nakov
-  - Borja Navarro-Colorado
-  - P. Nugues
-  - Constantin Orasan
-  - Yannick Parmentier
-  - Stelios Piperidis
-  - Maja Popovic
-  - Prokopis Prokopidis
-  - Alessandro Raganato
-  - German Rigau
-  - Satoshi Sekine
-  - Michel Simard
-  - Sunayana Sitaram
-  - Vivek Srikumar
-  - Irina Temnikova
-  - Juan-Manuel Torres-Moreno
-  - Andrea Varga
-  - Ivan Vulic
-  - Hua-Zheng Wang
-  - Rui Wang
-  - Qing Wu
-  - K. Xu
-  - T. Yano
-  - Hai-Ying Zhao
-  - Jun-Yuan Zhao
-  - Guang-You Zhou
-  - Mio Arai
-  - Tomonori Kodaira
-  - Jonathan K. Kummerfeld
-  - Sai R. Gouravajhala
-  - Joseph Peper
-  - Vignesh Athreya
-  - Chulaka Gunasekara
-  - Mennatallah El-Assady
-  - Wolfgang Jentner
-  - F. Sperrle
-  - Rita Sevastjanova
-  - Annette Hautli-Janisz
-  - Miriam Butt
-  - D. Keim
-  - D. Keim
-  - Mei Chen
-  - Shih-Ting Huang
-  - Hung-Ting Hsieh
-  - T. Kao
-  - Jason S. Chang
-  - A. Kilgarriff
-  - P. Rychlý
-  - Pavel Smř
-  - David Tugwell
-  - S. Matsubara
-  - Yoshihide Kato
-  - Seiji Egawa
-  - T. Mizumoto
-  - M. Komachi
-  - Masaaki Nagata
-  - Y. Matsumoto
-  - K. Nishina
-  - Bor Hodoek
-  - Yutaka Yagi
-  - Takeshi Abekawa
-  - Hiromi Oyama
-  - Yuji Mastumoto
-  - E. Rakhilina
-  - Анастасия Сергеевна Выренкова
-  - Elmira Mustakimova
-  - Toshikazu Tajiri
-  - D. Wible
-  - Nai-Lung Tsao
-  - Tzu-Hsi Yen
-  - Jian-Cheng Wu
-  - Jim Chang
-  - J. Boisson
-  - Rebecca S. Portnoff
-  - Sadia Afroz
-  - Greg Durrett
-  - Jonathan K. Kummerfeld
-  - T. Berg-Kirkpatrick
-  - Damon Mccoy
-  - К. Levchenko
-  - V. Paxson
-  - Younes Samih
-  - Wolfgang Maier
-  - L. Kallmeyer
-  - B. South
-  - Shu-Ying Shen
-  - J. Leng
-  - Tyler Forbush
-  - S. Duvall
-  - W. Chapman
-  - Pontus Stenetorp
-  - Sampo Pyysalo
-  - Goran Topi
-  - T. Ohta
-  - S. Ananiadou
-  - Jun'ichi Tsujii
-  - Amber Stubbs
-  - Antoine Widlcher
-  - Y. Mathet
-  - Jie Yang
-  - Yue Zhang
-  - Lin-Wei Li
-  - Xingxuan Li
-  - Iryna Seid Muhie Yimam
-  - Richard Gurevych
-  - Christian Eckart De Castilho
-  - Biemann
-  - M. Baroni
-  - G. Dinu
-  - Germán Kruszewski
-  - Yu-Bo Chen
-  - Li-Heng Xu
-  - Kang Liu
-  - D. Zeng
-  - Jun-Yuan Zhao
-  - G. Doddington
-  - A. Mitchell
-  - Mark A. Przybocki
-  - L. Ramshaw
-  - S. Strassel
-  - R. Weischedel
-  - Germán Ferrero
-  - Audi Primadhanty
-  - A. Quattoni
-  - Marjorie Freedman
-  - Elizabeth Boschee
-  - Ryan Gabbard
-  - Gary Kratkiewicz
-  - Nicolas Ward
-  - Ralph Weishedel
-  - Yi-Fan He
-  - R. Grishman
-  - Yun-Yao Li
-  - Laura Chiticariu
-  - Hua Yang
-  - Frederick Reiss
-  - Arnaldo Carreno-Fuentes
-  - Thilo Michael
-  - A. Akbik
-  - M. Mintz
-  - S. Bills
-  - R. Snow
-  - Dan Jurafsky
-  - Thien Huu Nguyen
-  - Kyunghyun Cho
-  - Liu Fu
-  - Hao-Ruo Peng
-  - Yang-Qiu Song
-  - Dan Roth
-  - D. Bahdanau
-  - Y. Bengio
-  - Anthony Bau
-  - Yonatan Belinkov
-  - Hassan Sajjad
-  - Nadir Durrani
-  - Fahim Dalvi
-  - James R. Glass
-  - J. Devlin
-  - M. Chang
-  - Kenton Lee
-  - K. Toutanova
-  - Jaesong Lee
-  - Joong-Hwi Shin
-  - Junseok Kim
-  - Shu-Sen Liu
-  - Tao Li
-  - Zhi-Ming Li
-  - Vivek Srikumar
-  - Peer-Timo Valerio Pascucci
-  - Bremer
-  - Alessandro Raganato
-  - J. Tiedemann
-  - Tim Rocktschel
-  - Edward Grefenstette
-  - K. Hermann
-  - T. Kociský
-  - P. Blunsom
-  - Alexander M. Rush
-  - S. Chopra
-  - J. Weston
-  - J. Vig
-  - Jieyu Zhao
-  - Tian-Lu Wang
-  - M. Yatskar
-  - Vicente Ordonez
-  - Kai-Wei Chang
-  - Jon Louis
-  - Bentley
-  - M. Charfuelan
-  - I. Steiner
-  - Li Dong
-  - Mirella Lapata
-  - Mark Johnson
-  - D. Povey
-  - Arnab Ghoshal
-  - Gilles Boulianne
-  - Yu-Shiuan Wang
-  - J. Berant
-  - P. Liang
-  - Luke Zettlemoyer
-  - Michael Collins
-  - Kalina Bontcheva
-  - H. Cunningham
-  - I. Roberts
-  - A. Roberts
-  - V. Tablan
-  - N. Aswani
-  - Genevieve M. Gorrell
-  - Richard Eckart de Castilho
-  - Va Mjdricza-Maydt
-  - Seid Muhie Yimam
-  - Silvana Hartmann
-  - Iryna Gurevych
-  - A. Frank
-  - Christian Biemann
-  - Wei Chen
-  - Will Styler
-  - A. Culotta
-  - A. Mccallum
-  - Stephan Druskat
-  - Lennart Bierkandt
-  - V. Gast
-  - Christoph Rzymski
-  - F. Zipser
-  - Guillaume Lample
-  - Miguel Ballesteros
-  - Sandeep Subramanian
-  - Kazuya Kawakami
-  - C. Dyer
-  - Bill Yuchen Lin
-  - Frank F. Xu
-  - Zhi-Yi Luo
-  - Ke-Fu Zhu
-  - Bill Yuchen
-  - Lin
-  - Wei Lu
-  - Li-Yuan Liu
-  - Jing-Bo Shang
-  - Xian-Gang Ren
-  - Huan Gui
-  - Jia-Jia Peng
-  - Jia-Wei Han
-  - D. Christopher
-  - M. Manning
-  - John Surdeanu
-  - J. Bauer
-  - Steven Finkel
-  - David Bethard
-  - Mc-Closky
-  - An Thanh Nguyen
-  - Byron Wallace
-  - Jessy Junyi
-  - An-Ran Li
-  - Matthew Nenkova
-  - Lease
-  - P. Ogren
-  - F. Rodrigues
-  - Francisco Pereira
-  - Bernardete Ribeiro
-  - Jia-Lu Liu
-  - Meng Jiang
-  - Clare R. Voss
-  - Yan-Yao Shen
-  - Hyokun Yun
-  - Zachary C. Lipton
-  - Yakov Kronrod
-  - Anima Anandkumar
-  - Aditya Siddhant
-  - Zachary C. Lipton
-  - X. Wang
-  - Yue Zhang
-  - Yue Zhang
-  - M. Zitnik
-  - C. Langlotz
-  - Yao-Sheng Yang
-  - Mei-Shan Zhang
-  - Wen-Liang Chen
-  - Wei Zhang
-  - Hao-Fen Wang
-  - M. Zhang
-  - Christian Eckart De Castilho
-  - Silver
-  - Jianfeng Gao
-  - Michel Galley
-  - Li-Hong Li
-  - Young-Bum Kim
-  - Sung-Jin Lee
-  - Karl Stratos
-  - Philipp
-  - Wen-Qiang Lei
-  - Xisen Jin
-  - Min-Yen Kan
-  - Zhao-Chun Ren
-  - X. He
-  - David Yin
-  - Milica Franc Ois Mairesse
-  - Filip Gasic
-  - Simon Jurcicek
-  - Blaise Keizer
-  - Kai Thomson
-  - Steve Yu
-  - Young
-  - Christopher D. Manning
-  - M. Surdeanu
-  - John Bauer
-  - J. Finkel
-  - Steven Bethard
-  - D. McClosky
-  - Jost Schatzmann
-  - Blaise Thomson
-  - Karl Weilhammer
-  - Hu-Gui Ye
-  - Steve Young
-  - I. Sutskever
-  - O. Vinyals
-  - Q. Le
-  - Stefan
-  - Tsung-Hsien Wen
-  - Milica Gasic
-  - N. Mrki
-  - Pei-Hao Su
-  - David Vandyke
-  - Jason D. Williams
-  - Antoine Raux
-  - Deepak Ramachandran
-  - A. Black
-  - Ronald Williams
-  - G. Evermann
-  - M. Gales
-  - Thomas Hain
-  - Dan Kershaw
-  - Xun-Ying Liu
-  - G. Moore
-  - J. Odell
-  - D. Ollason
-  - D. Povey
-  - Vicente Alabau
-  - Ragnar Bonk
-  - C. Buck
-  - M. Carl
-  - F. Casacuberta
-  - M. Garca-Martnez
-  - Jess Gonzlez-Rubio
-  - Philipp Koehn
-  - Luis A. Leiva
-  - B. Mesa-Lao
-  - Daniel Ortiz-Martnez
-  - Hervé Saint-Amand
-  - Germn Sanchis-Trilles
-  - Chara Tsoukala
-  - Ana Guerberof
-  - Arenas
-  - Robert Dale
-  - Miguel Domingo
-  - Lvaro Peris
-  - Alexandre Helle
-  - Amando Estela
-  - Laurent Bi
-  - M. Herranz
-  - Marcello Federico
-  - N. Bertoldi
-  - M. Cettolo
-  - Matteo Negri
-  - M. Turchi
-  - M. Trombetti
-  - A. Cattelan
-  - A. Fariña
-  - D. Lupinetti
-  - A. Martines
-  - A. Massidda
-  - H. Schwenk
-  - L. Barrault
-  - Frédéric Blain
-  - Ulrich Germann
-  - Ke Hu
-  - Patrick Cadwell
-  - G. Klein
-  - Yoon Kim
-  - Y. Deng
-  - Jean Senellart
-  - Rebecca Knowles
-  - S. Sri
-  - Ram Kothur
-  - M. Burtsev
-  - A. Seliverstov
-  - R. Airapetyan
-  - M. Arkhipov
-  - D. Baymurzina
-  - N. Bushkov
-  - O. Gureenkova
-  - T. Khakhulin
-  - Yuri Kuratov
-  - D. Kuznetsov
-  - A. Litinsky
-  - V. Logacheva
-  - A. Lymar
-  - Valentin Malykh
-  - M. Petrov
-  - V. Polulyakh
-  - Leonid Pugachev
-  - A. Sorokin
-  - Мария Александровна Вихрева
-  - M. Zaynutdinov
-  - James Martin
-  - P. Lison
-  - C. Kennington
-  - Samuel Louvan
-  - B. Magnini
-  - Grgoire Mesnil
-  - Y. Dauphin
-  - K. Yao
-  - Li Deng
-  - Dilek Z. Hakkani-Tür
-  - Xiao-Dong He
-  - Larry Heck
-  - Gokhan Tur
-  - Dong Yu
-  - Stefan Ultes
-  - L. Rojas-Barahona
-  - Dongho Kim
-  year: 2019
-  type: conference
-  doi: 10.18653/v1/p19-3
-  url: https://www.semanticscholar.org/paper/7643d41d9937d61d04219c7066a7e34c2170782b
-  pdf: https://www.aclweb.org/anthology/P19-3.pdf
-  sources:
-  - semanticscholar
-  anthology: https://aclanthology.org/P19-3/
-  doi_url: https://doi.org/10.18653/v1/p19-3
 - title: A Multilingual Information Extraction Pipeline for Investigative Journalism
   authors:
   - Gregor Wiedemann

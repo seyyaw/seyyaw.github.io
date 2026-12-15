@@ -654,8 +654,16 @@ def apply_manual(records, manual):
         if target is None:
             print(f"  ! override matched nothing: {ov.get('title') or ov.get('doi')}")
             continue
+        # `force: true` lets an override also correct the title and doi, for
+        # records an index got wrong (typos, a preprint doi for a paper that
+        # has a proceedings doi).
+        force = ov.get("force", False)
         for k, v in ov.items():
-            if k not in ("doi", "title") or not target.get(k):
+            if k == "force":
+                continue
+            if force or k not in ("doi", "title") or not target.get(k):
+                if k == "doi" and target.get("doi") != v:
+                    target.pop("doi_url", None)
                 target[k] = v
         if "type" in ov:
             target["_type_locked"] = True

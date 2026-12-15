@@ -79,6 +79,50 @@ overrides:
   award: Best Paper Award, EEUCA 2026 @ ACL 2026
   pdf: /files/POLAR-EEUCA-2026.pdf
   venue: 'Findings of the Association for Computational Linguistics: ACL 2026'
+  authors:
+  - 'Usman Naseem'
+  - 'Robert Geislinger'
+  - 'Juan Ren'
+  - 'Sarah Kohail'
+  - 'Rudy Alexandro Garrido Veliz'
+  - 'P Sam Sahil'
+  - 'Yiran Zhang'
+  - 'Idris Abdulmumin'
+  - 'Marco Antonio Stranisci'
+  - 'Özge Alacam'
+  - 'Cengiz Acarturk'
+  - 'Aisha Jabr'
+  - 'Saba Anwar'
+  - 'Abinew Ali Ayele'
+  - 'Simona Frenda'
+  - 'Alessandra Teresa Cignarella'
+  - 'Elena Tutubalina'
+  - 'Oleg Rogov'
+  - 'Aung Kyaw Htet'
+  - 'Xintong Wang'
+  - 'Surendrabikram Thapa'
+  - 'Kritesh Rauniyar'
+  - 'Tanmoy Chakraborty'
+  - 'MD Arfeen Zeeshan'
+  - 'Dheeraj Kodati'
+  - 'Satya Keerthi'
+  - 'Sahar Moradizeyveh'
+  - 'Firoj Alam'
+  - 'Md Arid Hasan'
+  - 'Syed Ishtiaque Ahmed'
+  - 'Ye Kyaw Thu'
+  - 'Shantipriya Parida'
+  - 'Ihsan Ayyub Qazi'
+  - 'Lilian Diana Awuor Wanzare'
+  - 'Nelson Odhiambo Onyango'
+  - 'Clemencia Siro'
+  - 'Jane Wanjiru Kimani'
+  - 'Ibrahim Said Ahmad'
+  - 'Adem Chanie Ali'
+  - 'Martin Semmann'
+  - 'Chris Biemann'
+  - 'Shamsuddeen Hassan Muhammad'
+  - 'Seid Muhie Yimam'
 - title: 'HateXplain: A Benchmark Dataset for Explainable Hate Speech Detection'
   pdf: https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2021-mathewetal-aaai-hatexplain.pdf
   venue: Proceedings of the 35th AAAI Conference on Artificial Intelligence (AAAI 2021)
@@ -139,9 +183,17 @@ overrides:
 - title: 'A Brief Analysis Of Amharic Nlp: From Pos Tagging To Question Answering'
   venue: Invited talk / presentation slides deposited on Zenodo (September 2016)
   type: other
-- title: 'A Case Against Implicit Standards: Homophone Normalization in Machine Translation for Languages
-    that use the Ge''ez Script'
+- title: 'A Case Against Implicit Standards: Homophone Normalization in Machine Translation for Languages that use the Ge’ez Script'
   venue: Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing
+  force: true
+  authors:
+  - 'Hellina Hailu Nigatu'
+  - 'Atnafu Lambebo Tonja'
+  - 'Henok Biadglign Ademtew'
+  - 'Hizkiel Mitiku Alemayehu'
+  - 'Negasi Haile Abadi'
+  - 'Tadesse Destaw Belay'
+  - 'Seid Muhie Yimam'
 - title: A Multilingual Information Extraction Pipeline for Investigative\n Journalism
   venue: 'Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing: System
     Demonstrations'
@@ -167,6 +219,15 @@ overrides:
   anthology: https://aclanthology.org/2023.emnlp-main.862/
 - title: 'AfroXLMR-Social: Adapting Pre-trained Language Models for African Languages Social Media Text'
   venue: 'Findings of the Association for Computational Linguistics: EMNLP 2025'
+  authors:
+  - 'Tadesse Destaw Belay'
+  - 'Israel Abebe Azime'
+  - 'Ibrahim Said Ahmad'
+  - 'David Ifeoluwa Adelani'
+  - 'Idris Abdulmumin'
+  - 'Abinew Ali Ayele'
+  - 'Shamsuddeen Hassan Muhammad'
+  - 'Seid Muhie Yimam'
 - title: 'AM-DETOX: Analyzing Amharic Text Detoxification Using Large Language Models'
   venue: 2025 International Conference on Information and Communication Technology for Development for
     Africa (ICT4DA)
@@ -190,6 +251,7 @@ overrides:
 - title: 'BLEnD: A Benchmark for LLMs on Everyday Knowledge in Diverse Cultures and Languages'
   venue: Advances in Neural Information Processing Systems 37 (NeurIPS 2024) Datasets and Benchmarks Track
   type: conference
+  pdf: 'https://arxiv.org/pdf/2406.09948'
 - title: Challenges of Amharic Hate Speech Data Annotation Using Yandex Toloka Crowdsourcing Platform
   venue: Proceedings of the Sixth Widening NLP Workshop (WiNLP), Abu Dhabi, United Arab Emirates
   type: workshop
@@ -201,6 +263,105 @@ overrides:
     1: Long Papers)'
   type: conference
   anthology: https://aclanthology.org/2026.acl-long.1527/
+  force: true
+  authors:
+  - 'Pedro Ortiz Suarez'
+  - 'Laurie Burchell'
+  - 'Catherine Arnett'
+  - 'Rafael Mosquera'
+  - 'Sara Hincapié Monsalve'
+  - 'Thom Vaughan'
+  - 'Damian Stewart'
+  - 'Malte Ostendorff'
+  - 'Idris Abdulmumin'
+  - 'Vukosi Marivate'
+  - 'Shamsuddeen Hassan Muhammad'
+  - 'Atnafu Lambebo Tonja'
+  - 'Hend Al-Khalifa'
+  - 'Nadia Ghezaiel Hammouda'
+  - 'Verrah Akinyi Otiende'
+  - 'Tack Hwa Wong'
+  - 'Jakhongir Saydaliev'
+  - 'Melika Nobakhtian'
+  - 'Muhammad Ravi Shulthan Habibi'
+  - 'Chalamalasetti Kranti'
+  - 'Carol Muchemi'
+  - 'Khang Nguyen'
+  - 'Faisal Muhammad Adam'
+  - 'Luis Frentzen Salim'
+  - 'Reem Alqifari'
+  - 'Cynthia Jayne Amol'
+  - 'Joseph Marvin Imperial'
+  - 'Ilker Kesen'
+  - 'Ahmad Mustafid'
+  - 'Pavel Stepachev'
+  - 'Leshem Choshen'
+  - 'David Anugraha'
+  - 'Hamada Nayel'
+  - 'Seid Muhie Yimam'
+  - 'Vallerie Alexandra Putra'
+  - 'My Chiffon Nguyen'
+  - 'Azmine Toushik Wasi'
+  - 'Gouthami Vadithya'
+  - 'Rob van der Goot'
+  - 'Lanwenn ar C''horr'
+  - 'Karan Dua'
+  - 'Andrew Yates'
+  - 'Mithil Bangera'
+  - 'Yeshil Bangera'
+  - 'Hitesh Laxmichand Patel'
+  - 'Shu Okabe'
+  - 'Fenal Ashokbhai Ilasariya'
+  - 'Dmitry Gaynullin'
+  - 'Genta Indra Winata'
+  - 'Yiyuan Li'
+  - 'Juan Pablo Martínez'
+  - 'Amit Agarwal'
+  - 'Ikhlasul Akmal Hanif'
+  - 'Raia Abu Ahmad'
+  - 'Esther Adenuga'
+  - 'Filbert Aurelian Tjiaranata'
+  - 'Weerayut Buaphet'
+  - 'Michael Anugraha'
+  - 'Sowmya Vajjala'
+  - 'Benjamin L Rice'
+  - 'Azril Hafizi Amirudin'
+  - 'Jesujoba Oluwadara Alabi'
+  - 'Srikant Panda'
+  - 'Yassine Toughrai'
+  - 'Bruhan Kyomuhendo'
+  - 'Daniel Ruffinelli'
+  - 'Akshata'
+  - 'Manuel Goulão'
+  - 'Ej Zhou'
+  - 'Ingrid Gabriela Franco Ramirez'
+  - 'Cristina Aggazzotti'
+  - 'Konstantin Dobler'
+  - 'Jun Kevin'
+  - 'Quentin Pagès'
+  - 'Nicholas Andrews'
+  - 'Nuhu Ibrahim'
+  - 'Mattes Ruckdeschel'
+  - 'Amr Keleg'
+  - 'Mike Zhang'
+  - 'Casper Rufaro Muziri'
+  - 'Saron Samuel'
+  - 'Sotaro Takeshita'
+  - 'Kun Kerdthaisong'
+  - 'Luca Foppiano'
+  - 'Rasul Dent'
+  - 'Tommaso Green'
+  - 'Ahmad Mustapha Wali'
+  - 'Kamohelo Makaaka'
+  - 'Vicky Feliren'
+  - 'Inshirah Idris'
+  - 'Hande Celikkanat'
+  - 'Abdulhamid Abubakar'
+  - 'Jean Maillard'
+  - 'Benoît Sagot'
+  - 'Thibault Clérice'
+  - 'Kenton Murray'
+  - 'Sarah K. K. Luger'
 - title: 'CULEMO: Cultural Lenses on Emotion -- Benchmarking LLMs for Cross-Cultural Emotion Understanding'
   venue: 'Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume
     1: Long Papers)'
@@ -350,6 +511,10 @@ overrides:
   anthology: https://aclanthology.org/2026.semeval-1.453/
 - title: 'SemRel2024: A Collection of Semantic Textual Relatedness Datasets for 13 Languages'
   venue: 'Findings of the Association for Computational Linguistics: ACL 2024'
+  force: true
+  doi: '10.18653/v1/2024.findings-acl.147'
+  pdf: 'https://aclanthology.org/2024.findings-acl.147.pdf'
+  anthology: 'https://aclanthology.org/2024.findings-acl.147/'
 - title: 'Silenced voices: social media polarization and women''s marginalization in peacebuilding during
     the Northern Ethiopia War'
   venue: 'i-com: Journal of Interactive Media'
@@ -406,6 +571,17 @@ overrides:
 - title: Par4Sim - Adaptive Paraphrasing for Text Simplification
   anthology: https://aclanthology.org/C18-1028/
 
+- title: 'Explainable Emotion and Mental Health Reasoning in Large Language Models Using Theories of Emotion'
+  authors:
+  - 'Tadesse Destaw Belay'
+  - 'Iqra Ameer'
+  - 'Helena Gomez Adorno'
+  - 'Alexander F. Gelbukh'
+  - 'Eusebio Ricardez Vázquez'
+  - 'Olga Kolesnikova'
+  - 'Grigori Sidorov'
+  - 'Seid Muhie Yimam'
+
 # Titles below are removed from the generated list. Matching is on a
 # normalised substring, so a distinctive prefix is sufficient.
 exclude:
@@ -435,5 +611,8 @@ exclude:
   - "HateModerate: Grounding and Benchmarking Hate Speech Detection"
   # Duplicate record of arXiv 2509.25477, indexed under a second title.
   - "The Rise of AfricaNLP: A Survey of Contributions, Contributors, Community Impact, and Bibliometric Analysis"
+  # Whole proceedings volumes indexed as papers, with every cited author attached.
+  - "Proceedings of the 5th Workshop on Online Abuse and Harms"
+  - "Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics: System Demonstrations"
   # Presentation slides deposited on Zenodo, not a publication.
   - "A Brief Analysis Of Amharic Nlp: From Pos Tagging To Question Answering"
