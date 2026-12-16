@@ -229,3 +229,13 @@ $line: #e3e8ee;
   .pub-controls { flex-direction: column; align-items: stretch; }
   .pub-search { width: 100%; }
 }
+
+/* Visitor counter (homepage footer) */
+.visitor-count {
+  margin: 0 0 0.8em;
+  font-size: 0.85rem;
+  color: #6b7684;
+
+  .fa { margin-right: 0.3em; color: #0b5fa5; }
+  span { font-weight: 600; color: #1f2933; }
+}

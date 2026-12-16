@@ -118,6 +118,9 @@ $d-accent-2:  #ff9ec4;
   .page__footer { background: $d-surface; border-top-color: $d-line; color: $d-muted; }
   .page__footer a, .page__footer-copyright { color: $d-muted; }
   .page__footer a:hover { color: $d-accent; }
+  .visitor-count { color: $d-muted; }
+  .visitor-count .fa { color: $d-accent; }
+  .visitor-count span { color: $d-ink; }
 
   /* Generic content blocks */
   .page__content table { color: $d-ink; }
