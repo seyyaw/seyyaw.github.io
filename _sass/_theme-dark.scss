@@ -119,7 +119,7 @@ $d-accent-2:  #ff9ec4;
   .page__footer a, .page__footer-copyright { color: $d-muted; }
   .page__footer a:hover { color: $d-accent; }
   .visitor-stats, .visitor-chart figcaption, .vc-value small { color: $d-muted; }
-  .visitor-count .fa { color: $d-accent; }
+  .visitor-count .fa, .visitor-breakdown summary { color: $d-accent; }
   .visitor-count span, .vc-label, .vc-value { color: $d-ink; }
   .vc-track { background: $d-surface-2; }
   .vc-bar { background: $d-accent; }

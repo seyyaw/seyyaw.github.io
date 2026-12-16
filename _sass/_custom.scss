@@ -244,6 +244,17 @@ $line: #e3e8ee;
   span { font-weight: 600; color: #1f2933; }
   small { margin-left: 0.4em; font-size: 0.8em; }
 }
+.visitor-breakdown {
+  summary {
+    cursor: pointer;
+    width: fit-content;
+    color: #0b5fa5;
+    font-size: 0.95em;
+
+    &:hover { text-decoration: underline; }
+  }
+  &[open] summary { margin-bottom: 0.8em; }
+}
 .visitor-charts {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));

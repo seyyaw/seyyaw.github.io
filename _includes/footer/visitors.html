@@ -21,6 +21,8 @@ GoatCounter's public counter, hidden until that loads.
   {%- assign top = all_countries | sort: "count" | reverse %}
   {%- assign cmax = v.continents | map: "count" | sort | last %}
   {%- assign kmax = top.first.count %}
+  <details class="visitor-breakdown">
+  <summary>Show visitor details</summary>
   <div class="visitor-charts">
     <figure class="visitor-chart">
       <figcaption>By continent</figcaption>
@@ -54,6 +56,7 @@ GoatCounter's public counter, hidden until that loads.
     </figure>
   </div>
   <p class="visitor-updated">Updated {{ v.updated | date: "%-d %B %Y" }}</p>
+  </details>
 {%- else %}
   <p class="visitor-count" id="visitor-count" hidden>
     <i class="fa fa-globe" aria-hidden="true"></i>
