@@ -15,25 +15,45 @@ GoatCounter's public counter, hidden until that loads.
     <span>{{ v.total }}</span> visitors from <span>{{ v.countries }}</span> countries
     <small>since {{ v.since | date: "%B %Y" }}</small>
   </p>
-  <details class="visitor-breakdown">
-    <summary>Visitors by continent</summary>
-    <ul class="visitor-continents">
-    {%- for c in v.continents %}
-      <li>
-        <div class="visitor-continent"><strong>{{ c.name }}</strong> <span>{{ c.count }}</span></div>
-        <div class="visitor-countries">
-        {%- for k in c.countries limit: 8 %}
-          <span class="visitor-country" title="{{ k.name }}: {{ k.count }}">{{ k.flag }} {{ k.name }} <b>{{ k.count }}</b></span>
-        {%- endfor %}
-        {%- if c.countries.size > 8 %}
-          <span class="visitor-country visitor-more">+{{ c.countries.size | minus: 8 }} more</span>
-        {%- endif %}
-        </div>
-      </li>
-    {%- endfor %}
-    </ul>
-    <p class="visitor-updated">Updated {{ v.updated | date: "%-d %B %Y" }}</p>
-  </details>
+  {%- comment -%} Top countries across all continents, largest first. {%- endcomment -%}
+  {%- assign all_countries = "" | split: "" %}
+  {%- for c in v.continents %}{% assign all_countries = all_countries | concat: c.countries %}{% endfor %}
+  {%- assign top = all_countries | sort: "count" | reverse %}
+  {%- assign cmax = v.continents | map: "count" | sort | last %}
+  {%- assign kmax = top.first.count %}
+  <div class="visitor-charts">
+    <figure class="visitor-chart">
+      <figcaption>By continent</figcaption>
+      <ul>
+      {%- for c in v.continents %}
+        {%- assign w = c.count | times: 100.0 | divided_by: cmax %}
+        {%- assign pct = c.count | times: 100.0 | divided_by: v.total | round %}
+        {%- if pct == 0 %}{% assign pct = "<1" %}{% endif %}
+        <li title="{{ c.name }}: {{ c.count }} visitors ({{ pct }}%)">
+          <span class="vc-label">{{ c.name }}</span>
+          <span class="vc-track"><span class="vc-bar" style="width: {{ w }}%"></span></span>
+          <span class="vc-value">{{ c.count }} <small>{{ pct }}%</small></span>
+        </li>
+      {%- endfor %}
+      </ul>
+    </figure>
+    <figure class="visitor-chart">
+      <figcaption>Top countries</figcaption>
+      <ul>
+      {%- for k in top limit: 10 %}
+        {%- assign w = k.count | times: 100.0 | divided_by: kmax %}
+        {%- assign pct = k.count | times: 100.0 | divided_by: v.total | round %}
+        {%- if pct == 0 %}{% assign pct = "<1" %}{% endif %}
+        <li title="{{ k.name }}: {{ k.count }} visitors ({{ pct }}%)">
+          <span class="vc-label"><span class="vc-flag" aria-hidden="true">{{ k.flag }}</span>{{ k.name }}</span>
+          <span class="vc-track"><span class="vc-bar" style="width: {{ w }}%"></span></span>
+          <span class="vc-value">{{ k.count }} <small>{{ pct }}%</small></span>
+        </li>
+      {%- endfor %}
+      </ul>
+    </figure>
+  </div>
+  <p class="visitor-updated">Updated {{ v.updated | date: "%-d %B %Y" }}</p>
 {%- else %}
   <p class="visitor-count" id="visitor-count" hidden>
     <i class="fa fa-globe" aria-hidden="true"></i>
