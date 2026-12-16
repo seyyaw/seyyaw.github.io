@@ -1,23 +1,55 @@
 {%- comment -%}
-Visitor count in the homepage footer, read from GoatCounter (the site's existing
-analytics, see goatcounter_code in _config.yml). Hidden until the count loads,
-so nothing shows if the GoatCounter setting "Allow adding visitor counts on
-your website" is off or the request fails.
+Visitor stats in the homepage footer.
+
+With _data/visitors.yml (written nightly by scripts/fetch_visitors.py via the
+"Update visitor stats" workflow) it shows the total and visitors grouped by
+continent and country. Without it, it falls back to the live total from
+GoatCounter's public counter, hidden until that loads.
 {%- endcomment -%}
 {%- if page.url == "/" and site.goatcounter_code and site.goatcounter_code != "" %}
-<p class="visitor-count" id="visitor-count" hidden>
-  <i class="fa fa-globe" aria-hidden="true"></i>
-  <span id="visitor-count-number"></span> visitors
-</p>
-<script>
-  (function () {
-    var url = 'https://{{ site.goatcounter_code }}.goatcounter.com/counter/TOTAL.json';
-    if (!window.fetch) return;
-    fetch(url).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
-      if (!d || !d.count) return;
-      document.getElementById('visitor-count-number').textContent = d.count;
-      document.getElementById('visitor-count').hidden = false;
-    }).catch(function () {});
-  })();
-</script>
+{%- assign v = site.data.visitors %}
+<div class="visitor-stats">
+{%- if v and v.total > 0 %}
+  <p class="visitor-count">
+    <i class="fa fa-globe" aria-hidden="true"></i>
+    <span>{{ v.total }}</span> visitors from <span>{{ v.countries }}</span> countries
+    <small>since {{ v.since | date: "%B %Y" }}</small>
+  </p>
+  <details class="visitor-breakdown">
+    <summary>Visitors by continent</summary>
+    <ul class="visitor-continents">
+    {%- for c in v.continents %}
+      <li>
+        <div class="visitor-continent"><strong>{{ c.name }}</strong> <span>{{ c.count }}</span></div>
+        <div class="visitor-countries">
+        {%- for k in c.countries limit: 8 %}
+          <span class="visitor-country" title="{{ k.name }}: {{ k.count }}">{{ k.flag }} {{ k.name }} <b>{{ k.count }}</b></span>
+        {%- endfor %}
+        {%- if c.countries.size > 8 %}
+          <span class="visitor-country visitor-more">+{{ c.countries.size | minus: 8 }} more</span>
+        {%- endif %}
+        </div>
+      </li>
+    {%- endfor %}
+    </ul>
+    <p class="visitor-updated">Updated {{ v.updated | date: "%-d %B %Y" }}</p>
+  </details>
+{%- else %}
+  <p class="visitor-count" id="visitor-count" hidden>
+    <i class="fa fa-globe" aria-hidden="true"></i>
+    <span id="visitor-count-number"></span> visitors
+  </p>
+  <script>
+    (function () {
+      var url = 'https://{{ site.goatcounter_code }}.goatcounter.com/counter/TOTAL.json';
+      if (!window.fetch) return;
+      fetch(url).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+        if (!d || !d.count) return;
+        document.getElementById('visitor-count-number').textContent = d.count;
+        document.getElementById('visitor-count').hidden = false;
+      }).catch(function () {});
+    })();
+  </script>
+{%- endif %}
+</div>
 {%- endif %}
